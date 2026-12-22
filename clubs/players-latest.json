@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-21T00:08:01.328Z",
-  "snapshotCount": 259,
-  "playerCount": 816,
+  "generatedAt": "2026-12-22T02:31:40.181Z",
+  "snapshotCount": 260,
+  "playerCount": 819,
   "players": {
     "#2RR9C2LV2": [
       {
@@ -2070,6 +2070,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 163438,
+        "prestige": 142,
+        "teamWins": 37088,
+        "showdownWins": 10199,
+        "club": "RealDutch"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 163438,
         "prestige": 142,
         "teamWins": 37088,
@@ -4394,6 +4402,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 137669,
+        "prestige": 121,
+        "teamWins": 37076,
+        "showdownWins": 9237,
+        "club": "RealDutch"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 137669,
         "prestige": 121,
         "teamWins": 37076,
@@ -8995,6 +9011,14 @@
         "teamWins": 39122,
         "showdownWins": 5243,
         "club": "RealDutch"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 218095,
+        "prestige": 207,
+        "teamWins": 39137,
+        "showdownWins": 5245,
+        "club": "RealDutch"
       }
     ],
     "#22LRC9RQJ": [
@@ -12674,6 +12698,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 136608,
+        "prestige": 122,
+        "teamWins": 18425,
+        "showdownWins": 11896,
+        "club": "RealDutch"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 136608,
         "prestige": 122,
         "teamWins": 18425,
@@ -16977,6 +17009,14 @@
         "teamWins": 34977,
         "showdownWins": 3346,
         "club": "RealDutch"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 144433,
+        "prestige": 129,
+        "teamWins": 34977,
+        "showdownWins": 3346,
+        "club": "RealDutch"
       }
     ],
     "#P22L09JPU": [
@@ -20831,6 +20871,14 @@
         "teamWins": 37204,
         "showdownWins": 7931,
         "club": "RealDutch"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 148538,
+        "prestige": 141,
+        "teamWins": 37204,
+        "showdownWins": 7931,
+        "club": "RealDutch"
       }
     ],
     "#2VUC08RU": [
@@ -23445,6 +23493,14 @@
         "teamWins": 34383,
         "showdownWins": 6736,
         "club": "RealDutch"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 133386,
+        "prestige": 129,
+        "teamWins": 34397,
+        "showdownWins": 6736,
+        "club": "RealDutch"
       }
     ],
     "#2GYL22CLL": [
@@ -25665,6 +25721,14 @@
         "teamWins": 21175,
         "showdownWins": 2203,
         "club": "RealDutch"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 144057,
+        "prestige": 130,
+        "teamWins": 21210,
+        "showdownWins": 2205,
+        "club": "RealDutch"
       }
     ],
     "#9QQG0PLY8": [
@@ -27734,6 +27798,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 120632,
+        "prestige": 109,
+        "teamWins": 26382,
+        "showdownWins": 7839,
+        "club": "RealDutch Force"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 120632,
         "prestige": 109,
         "teamWins": 26382,
@@ -29831,6 +29903,14 @@
         "teamWins": 34668,
         "showdownWins": 5863,
         "club": "RealDutch II"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 166194,
+        "prestige": 143,
+        "teamWins": 34674,
+        "showdownWins": 5863,
+        "club": "RealDutch II"
       }
     ],
     "#2G2P822U8": [
@@ -31900,6 +31980,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 128008,
+        "prestige": 114,
+        "teamWins": 37896,
+        "showdownWins": 5555,
+        "club": "RealDutch II"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 128008,
         "prestige": 114,
         "teamWins": 37896,
@@ -34847,6 +34935,14 @@
         "teamWins": 16852,
         "showdownWins": 13203,
         "club": "RealDutch II"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 110237,
+        "prestige": 104,
+        "teamWins": 16852,
+        "showdownWins": 13203,
+        "club": "RealDutch II"
       }
     ],
     "#PYRRQGLCP": [
@@ -37001,6 +37097,14 @@
         "trophies": 136283,
         "prestige": 116,
         "teamWins": 32972,
+        "showdownWins": 5758,
+        "club": "RealDutch II"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 136318,
+        "prestige": 116,
+        "teamWins": 32974,
         "showdownWins": 5758,
         "club": "RealDutch II"
       }
@@ -40713,6 +40817,14 @@
         "trophies": 154630,
         "prestige": 127,
         "teamWins": 35968,
+        "showdownWins": 10883,
+        "club": "RealDutch II"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 155083,
+        "prestige": 128,
+        "teamWins": 36024,
         "showdownWins": 10883,
         "club": "RealDutch II"
       }
@@ -45173,6 +45285,14 @@
         "teamWins": 15812,
         "showdownWins": 10158,
         "club": "RealDutch II"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 104317,
+        "prestige": 102,
+        "teamWins": 15812,
+        "showdownWins": 10158,
+        "club": "RealDutch II"
       }
     ],
     "#G9UJ8LGPJ": [
@@ -47242,6 +47362,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 120392,
+        "prestige": 109,
+        "teamWins": 6502,
+        "showdownWins": 6807,
+        "club": "RealDutch II"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 120392,
         "prestige": 109,
         "teamWins": 6502,
@@ -49875,6 +50003,14 @@
         "teamWins": 26785,
         "showdownWins": 7802,
         "club": "RealDutch II"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 143523,
+        "prestige": 128,
+        "teamWins": 26785,
+        "showdownWins": 7802,
+        "club": "RealDutch II"
       }
     ],
     "#28L2G9R8P": [
@@ -51949,6 +52085,14 @@
         "teamWins": 24926,
         "showdownWins": 16756,
         "club": "RealDutch II"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 126934,
+        "prestige": 110,
+        "teamWins": 24957,
+        "showdownWins": 16756,
+        "club": "RealDutch II"
       }
     ],
     "#92GJ9G8YG": [
@@ -54018,6 +54162,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 116226,
+        "prestige": 102,
+        "teamWins": 16970,
+        "showdownWins": 12648,
+        "club": "RealDutch II"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 116226,
         "prestige": 102,
         "teamWins": 16970,
@@ -56095,6 +56247,14 @@
         "trophies": 117411,
         "prestige": 104,
         "teamWins": 21140,
+        "showdownWins": 12922,
+        "club": "RealDutch II"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 117411,
+        "prestige": 104,
+        "teamWins": 21148,
         "showdownWins": 12922,
         "club": "RealDutch II"
       }
@@ -58429,6 +58589,14 @@
         "teamWins": 11230,
         "showdownWins": 8738,
         "club": "RealDutch II"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 108232,
+        "prestige": 101,
+        "teamWins": 11230,
+        "showdownWins": 8738,
+        "club": "RealDutch II"
       }
     ],
     "#82YPR88J": [
@@ -60501,6 +60669,14 @@
         "trophies": 120685,
         "prestige": 111,
         "teamWins": 32172,
+        "showdownWins": 7790,
+        "club": "RealDutch II"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 120803,
+        "prestige": 111,
+        "teamWins": 32207,
         "showdownWins": 7790,
         "club": "RealDutch II"
       }
@@ -62577,6 +62753,14 @@
         "teamWins": 17260,
         "showdownWins": 6908,
         "club": "RealDutch Light"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 107582,
+        "prestige": 100,
+        "teamWins": 17260,
+        "showdownWins": 6908,
+        "club": "RealDutch Light"
       }
     ],
     "#PLUUP9LJR": [
@@ -64574,6 +64758,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 108739,
+        "prestige": 102,
+        "teamWins": 33712,
+        "showdownWins": 7417,
+        "club": "RealDutch Elite"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 108739,
         "prestige": 102,
         "teamWins": 33712,
@@ -67615,6 +67807,14 @@
         "teamWins": 33628,
         "showdownWins": 8865,
         "club": "RealDutch Elite"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 122784,
+        "prestige": 112,
+        "teamWins": 33628,
+        "showdownWins": 8865,
+        "club": "RealDutch Elite"
       }
     ],
     "#22U8RVQRP": [
@@ -69689,6 +69889,14 @@
         "teamWins": 14298,
         "showdownWins": 18275,
         "club": "RealDutch Elite"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 130354,
+        "prestige": 112,
+        "teamWins": 14298,
+        "showdownWins": 18275,
+        "club": "RealDutch Elite"
       }
     ],
     "#220JC0LGV": [
@@ -71758,6 +71966,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 119722,
+        "prestige": 107,
+        "teamWins": 48409,
+        "showdownWins": 4774,
+        "club": "RealDutch Elite"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 119722,
         "prestige": 107,
         "teamWins": 48409,
@@ -75551,6 +75767,14 @@
         "teamWins": 44778,
         "showdownWins": 4186,
         "club": "RealDutch Elite"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 114414,
+        "prestige": 105,
+        "teamWins": 44779,
+        "showdownWins": 4186,
+        "club": "RealDutch Elite"
       }
     ],
     "#2P0VQ009U": [
@@ -78747,6 +78971,14 @@
         "teamWins": 19382,
         "showdownWins": 2704,
         "club": "RealDutch Elite"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 135230,
+        "prestige": 118,
+        "teamWins": 19388,
+        "showdownWins": 2704,
+        "club": "RealDutch Elite"
       }
     ],
     "#VJQG0UPQ": [
@@ -80819,6 +81051,14 @@
         "trophies": 112710,
         "prestige": 109,
         "teamWins": 37847,
+        "showdownWins": 8451,
+        "club": "RealDutch Elite"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 112710,
+        "prestige": 109,
+        "teamWins": 37856,
         "showdownWins": 8451,
         "club": "RealDutch Elite"
       }
@@ -84509,6 +84749,14 @@
         "teamWins": 40037,
         "showdownWins": 8550,
         "club": "RealDutch Elite"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 112744,
+        "prestige": 101,
+        "teamWins": 40039,
+        "showdownWins": 8550,
+        "club": "RealDutch Elite"
       }
     ],
     "#PG28VV22L": [
@@ -86793,6 +87041,14 @@
         "teamWins": 15573,
         "showdownWins": 5970,
         "club": "RealDutch Elite"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 118041,
+        "prestige": 92,
+        "teamWins": 15573,
+        "showdownWins": 5970,
+        "club": "RealDutch Elite"
       }
     ],
     "#PVYJ9YCL2": [
@@ -88872,6 +89128,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 107983,
+        "prestige": 103,
+        "teamWins": 21404,
+        "showdownWins": 6779,
+        "club": "RealDutch Elite"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 107983,
         "prestige": 103,
         "teamWins": 21404,
@@ -92699,6 +92963,14 @@
         "teamWins": 22473,
         "showdownWins": 18226,
         "club": "RealDutch Elite"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 126138,
+        "prestige": 106,
+        "teamWins": 22473,
+        "showdownWins": 18230,
+        "club": "RealDutch Elite"
       }
     ],
     "#2UC2G98PL": [
@@ -94773,6 +95045,14 @@
         "teamWins": 17000,
         "showdownWins": 5165,
         "club": "RealDutch Elite"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 121569,
+        "prestige": 116,
+        "teamWins": 17000,
+        "showdownWins": 5174,
+        "club": "RealDutch Elite"
       }
     ],
     "#Y9L8YRJ": [
@@ -96842,6 +97122,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 95576,
+        "prestige": 93,
+        "teamWins": 27767,
+        "showdownWins": 5748,
+        "club": "RealDutch OG"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 95576,
         "prestige": 93,
         "teamWins": 27767,
@@ -102759,6 +103047,14 @@
         "teamWins": 19122,
         "showdownWins": 11368,
         "club": "RealDutch Elite"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 109079,
+        "prestige": 98,
+        "teamWins": 19125,
+        "showdownWins": 11383,
+        "club": "RealDutch Elite"
       }
     ],
     "#2RR8PLQJRV": [
@@ -104828,6 +105124,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 102103,
+        "prestige": 100,
+        "teamWins": 512,
+        "showdownWins": 4895,
+        "club": "RealDutch Elite"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 102103,
         "prestige": 100,
         "teamWins": 512,
@@ -106906,6 +107210,14 @@
         "prestige": 20,
         "teamWins": 1849,
         "showdownWins": 2580,
+        "club": "RealDutch Stars"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 64262,
+        "prestige": 20,
+        "teamWins": 1851,
+        "showdownWins": 2591,
         "club": "RealDutch Stars"
       }
     ],
@@ -109601,6 +109913,14 @@
         "teamWins": 49613,
         "showdownWins": 4887,
         "club": "RealDutch Force"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 134523,
+        "prestige": 120,
+        "teamWins": 49613,
+        "showdownWins": 4887,
+        "club": "RealDutch Force"
       }
     ],
     "#CP9JLJYJ": [
@@ -111685,6 +112005,14 @@
         "teamWins": 10361,
         "showdownWins": 9131,
         "club": "RealDutch II"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 116611,
+        "prestige": 107,
+        "teamWins": 10361,
+        "showdownWins": 9131,
+        "club": "RealDutch II"
       }
     ],
     "#G98RLPV": [
@@ -113755,6 +114083,14 @@
       {
         "date": "2026-12-21",
         "trophies": 121728,
+        "prestige": 109,
+        "teamWins": 8004,
+        "showdownWins": 6935,
+        "club": "RealDutch Force"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 121711,
         "prestige": 109,
         "teamWins": 8004,
         "showdownWins": 6935,
@@ -115949,6 +116285,14 @@
         "teamWins": 10709,
         "showdownWins": 10685,
         "club": "RealDutch Force"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 123673,
+        "prestige": 114,
+        "teamWins": 10730,
+        "showdownWins": 10688,
+        "club": "RealDutch Force"
       }
     ],
     "#2JQQPYPPG": [
@@ -118022,6 +118366,14 @@
         "prestige": 114,
         "teamWins": 25954,
         "showdownWins": 9880,
+        "club": "RealDutch Force"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 119616,
+        "prestige": 114,
+        "teamWins": 25977,
+        "showdownWins": 9881,
         "club": "RealDutch Force"
       }
     ],
@@ -122685,6 +123037,14 @@
         "teamWins": 18285,
         "showdownWins": 6365,
         "club": "RealDutch Force"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 121361,
+        "prestige": 111,
+        "teamWins": 18285,
+        "showdownWins": 6367,
+        "club": "RealDutch Force"
       }
     ],
     "#PJ8VL2YY0": [
@@ -125417,6 +125777,14 @@
         "teamWins": 35948,
         "showdownWins": 7732,
         "club": "RealDutch Force"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 168737,
+        "prestige": 135,
+        "teamWins": 35948,
+        "showdownWins": 7732,
+        "club": "RealDutch Force"
       }
     ],
     "#9LPQ8PJC": [
@@ -127491,6 +127859,14 @@
         "teamWins": 9568,
         "showdownWins": 6665,
         "club": "RealDutch Force"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 117332,
+        "prestige": 111,
+        "teamWins": 9568,
+        "showdownWins": 6665,
+        "club": "RealDutch Force"
       }
     ],
     "#8UR2YJPL0": [
@@ -129557,6 +129933,14 @@
         "teamWins": 14641,
         "showdownWins": 12510,
         "club": "RealDutch Glory"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 133945,
+        "prestige": 121,
+        "teamWins": 14641,
+        "showdownWins": 12517,
+        "club": "RealDutch Glory"
       }
     ],
     "#2U8JCP8UG": [
@@ -131463,6 +131847,14 @@
         "trophies": 138401,
         "prestige": 129,
         "teamWins": 26722,
+        "showdownWins": 7049,
+        "club": "RealDutch"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 138401,
+        "prestige": 129,
+        "teamWins": 26741,
         "showdownWins": 7049,
         "club": "RealDutch"
       }
@@ -133538,6 +133930,14 @@
         "prestige": 106,
         "teamWins": 16632,
         "showdownWins": 8728,
+        "club": "RealDutch Force"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 116278,
+        "prestige": 106,
+        "teamWins": 16642,
+        "showdownWins": 8731,
         "club": "RealDutch Force"
       }
     ],
@@ -138105,6 +138505,14 @@
         "teamWins": 17537,
         "showdownWins": 14151,
         "club": "RealDutch Force"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 115009,
+        "prestige": 107,
+        "teamWins": 17545,
+        "showdownWins": 14151,
+        "club": "RealDutch Force"
       }
     ],
     "#9QUCGR8QC": [
@@ -140178,6 +140586,14 @@
         "prestige": 111,
         "teamWins": 35472,
         "showdownWins": 5502,
+        "club": "RealDutch Force"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 126825,
+        "prestige": 111,
+        "teamWins": 35499,
+        "showdownWins": 5507,
         "club": "RealDutch Force"
       }
     ],
@@ -142253,6 +142669,14 @@
         "teamWins": 19538,
         "showdownWins": 15114,
         "club": "RealDutch Force"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 129584,
+        "prestige": 117,
+        "teamWins": 19538,
+        "showdownWins": 15121,
+        "club": "RealDutch Force"
       }
     ],
     "#8ULGL0YYL": [
@@ -144325,6 +144749,14 @@
         "trophies": 126853,
         "prestige": 115,
         "teamWins": 14353,
+        "showdownWins": 8343,
+        "club": "RealDutch Force"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 127199,
+        "prestige": 115,
+        "teamWins": 14374,
         "showdownWins": 8343,
         "club": "RealDutch Force"
       }
@@ -149029,6 +149461,14 @@
         "teamWins": 17245,
         "showdownWins": 11101,
         "club": "RealDutch Glory"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 150856,
+        "prestige": 131,
+        "teamWins": 17250,
+        "showdownWins": 11115,
+        "club": "RealDutch Glory"
       }
     ],
     "#PGRPYLGRJ": [
@@ -151102,6 +151542,14 @@
         "prestige": 148,
         "teamWins": 37398,
         "showdownWins": 7266,
+        "club": "RealDutch Glory"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 162542,
+        "prestige": 148,
+        "teamWins": 37411,
+        "showdownWins": 7283,
         "club": "RealDutch Glory"
       }
     ],
@@ -154547,6 +154995,14 @@
         "teamWins": 30637,
         "showdownWins": 5209,
         "club": "RealDutch Glory"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 151529,
+        "prestige": 132,
+        "teamWins": 30658,
+        "showdownWins": 5209,
+        "club": "RealDutch Glory"
       }
     ],
     "#LUPC8LY": [
@@ -156619,6 +157075,14 @@
         "trophies": 134064,
         "prestige": 124,
         "teamWins": 23996,
+        "showdownWins": 5256,
+        "club": "RealDutch Glory"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 134064,
+        "prestige": 124,
+        "teamWins": 24008,
         "showdownWins": 5256,
         "club": "RealDutch Glory"
       }
@@ -158695,6 +159159,14 @@
         "teamWins": 30300,
         "showdownWins": 9239,
         "club": "RealDutch Glory"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 118986,
+        "prestige": 103,
+        "teamWins": 30300,
+        "showdownWins": 9245,
+        "club": "RealDutch Glory"
       }
     ],
     "#2U0U9RQJ8": [
@@ -160764,6 +161236,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 116552,
+        "prestige": 93,
+        "teamWins": 20068,
+        "showdownWins": 6849,
+        "club": "RealDutch Elite"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 116552,
         "prestige": 93,
         "teamWins": 20068,
@@ -165191,6 +165671,14 @@
         "teamWins": 19833,
         "showdownWins": 3864,
         "club": "RealDutch Glory"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 122669,
+        "prestige": 112,
+        "teamWins": 19840,
+        "showdownWins": 3864,
+        "club": "RealDutch Glory"
       }
     ],
     "#P0GLJP0PU": [
@@ -168851,6 +169339,14 @@
         "teamWins": 20560,
         "showdownWins": 6410,
         "club": "RealDutch Glory"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 135761,
+        "prestige": 111,
+        "teamWins": 20577,
+        "showdownWins": 6411,
+        "club": "RealDutch Glory"
       }
     ],
     "#GYYVJ8CQ8": [
@@ -171727,6 +172223,14 @@
         "teamWins": 6677,
         "showdownWins": 10735,
         "club": "RealDutch Glory"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 122130,
+        "prestige": 111,
+        "teamWins": 6677,
+        "showdownWins": 10735,
+        "club": "RealDutch Glory"
       }
     ],
     "#2GV808GC": [
@@ -173801,6 +174305,14 @@
         "teamWins": 30316,
         "showdownWins": 5599,
         "club": "RealDutch Glory"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 131142,
+        "prestige": 114,
+        "teamWins": 30319,
+        "showdownWins": 5600,
+        "club": "RealDutch Glory"
       }
     ],
     "#9PCL2PG0Q": [
@@ -175874,6 +176386,14 @@
         "prestige": 121,
         "teamWins": 29532,
         "showdownWins": 5208,
+        "club": "RealDutch Glory"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 142907,
+        "prestige": 121,
+        "teamWins": 29544,
+        "showdownWins": 5209,
         "club": "RealDutch Glory"
       }
     ],
@@ -178439,6 +178959,14 @@
         "teamWins": 21240,
         "showdownWins": 2703,
         "club": "RealDutch Glory"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 131034,
+        "prestige": 120,
+        "teamWins": 21246,
+        "showdownWins": 2703,
+        "club": "RealDutch Glory"
       }
     ],
     "#YU0Q08C2": [
@@ -180509,6 +181037,14 @@
       {
         "date": "2026-12-21",
         "trophies": 112444,
+        "prestige": 110,
+        "teamWins": 7935,
+        "showdownWins": 8709,
+        "club": "RealDutch Stars"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 112495,
         "prestige": 110,
         "teamWins": 7935,
         "showdownWins": 8709,
@@ -182587,6 +183123,14 @@
         "teamWins": 7491,
         "showdownWins": 9793,
         "club": "RealDutch Glory"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 117168,
+        "prestige": 107,
+        "teamWins": 7491,
+        "showdownWins": 9796,
+        "club": "RealDutch Glory"
       }
     ],
     "#9820YRUY": [
@@ -184492,6 +185036,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 107036,
+        "prestige": 88,
+        "teamWins": 22284,
+        "showdownWins": 3717,
+        "club": "RealDutch Stars"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 107036,
         "prestige": 88,
         "teamWins": 22284,
@@ -186571,6 +187123,14 @@
         "teamWins": 26397,
         "showdownWins": 15336,
         "club": "RealDutch Glory"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 149235,
+        "prestige": 127,
+        "teamWins": 26407,
+        "showdownWins": 15350,
+        "club": "RealDutch Glory"
       }
     ],
     "#RU2JUQ0V": [
@@ -188643,6 +189203,14 @@
         "trophies": 118164,
         "prestige": 95,
         "teamWins": 41746,
+        "showdownWins": 1727,
+        "club": "RealDutch Glory"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 118186,
+        "prestige": 95,
+        "teamWins": 41749,
         "showdownWins": 1727,
         "club": "RealDutch Glory"
       }
@@ -192960,6 +193528,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 130811,
+        "prestige": 99,
+        "teamWins": 21469,
+        "showdownWins": 8305,
+        "club": "RealDutch Force"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 130811,
         "prestige": 99,
         "teamWins": 21469,
@@ -197811,6 +198387,14 @@
         "teamWins": 11695,
         "showdownWins": 9559,
         "club": "RealDutch Stars"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 133277,
+        "prestige": 119,
+        "teamWins": 11695,
+        "showdownWins": 9559,
+        "club": "RealDutch Stars"
       }
     ],
     "#PJP0990UL": [
@@ -199880,6 +200464,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 131789,
+        "prestige": 117,
+        "teamWins": 13571,
+        "showdownWins": 9395,
+        "club": "RealDutch Glory"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 131789,
         "prestige": 117,
         "teamWins": 13571,
@@ -201959,6 +202551,14 @@
         "teamWins": 21585,
         "showdownWins": 2098,
         "club": "RealDutch Glory"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 134662,
+        "prestige": 116,
+        "teamWins": 21593,
+        "showdownWins": 2098,
+        "club": "RealDutch Glory"
       }
     ],
     "#LQ098PJJ": [
@@ -204031,6 +204631,14 @@
         "trophies": 128961,
         "prestige": 119,
         "teamWins": 39655,
+        "showdownWins": 5765,
+        "club": "RealDutch Stars"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 129024,
+        "prestige": 119,
+        "teamWins": 39661,
         "showdownWins": 5765,
         "club": "RealDutch Stars"
       }
@@ -208271,6 +208879,14 @@
         "teamWins": 30892,
         "showdownWins": 7980,
         "club": "RealDutch Stars"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 142486,
+        "prestige": 130,
+        "teamWins": 30901,
+        "showdownWins": 7981,
+        "club": "RealDutch Stars"
       }
     ],
     "#RQ0UGP9J": [
@@ -210345,6 +210961,14 @@
         "teamWins": 19231,
         "showdownWins": 9900,
         "club": "RealDutch Stars"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 123660,
+        "prestige": 105,
+        "teamWins": 19234,
+        "showdownWins": 9900,
+        "club": "RealDutch Stars"
       }
     ],
     "#292LY0L2J": [
@@ -212414,6 +213038,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 115910,
+        "prestige": 88,
+        "teamWins": 14755,
+        "showdownWins": 3693,
+        "club": "RealDutch Stars"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 115910,
         "prestige": 88,
         "teamWins": 14755,
@@ -215103,6 +215735,14 @@
         "teamWins": 12739,
         "showdownWins": 7026,
         "club": "RealDutch Stars"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 102351,
+        "prestige": 82,
+        "teamWins": 12739,
+        "showdownWins": 7026,
+        "club": "RealDutch Stars"
       }
     ],
     "#222VLGJ2V": [
@@ -217172,6 +217812,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 105331,
+        "prestige": 86,
+        "teamWins": 10640,
+        "showdownWins": 6745,
+        "club": "RealDutch Stars"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 105331,
         "prestige": 86,
         "teamWins": 10640,
@@ -219959,6 +220607,14 @@
         "teamWins": 17571,
         "showdownWins": 6508,
         "club": "RealDutch Elite"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 109928,
+        "prestige": 93,
+        "teamWins": 17581,
+        "showdownWins": 6510,
+        "club": "RealDutch Elite"
       }
     ],
     "#99VG08LR": [
@@ -222297,6 +222953,14 @@
         "trophies": 141084,
         "prestige": 121,
         "teamWins": 23124,
+        "showdownWins": 2637,
+        "club": "RealDutch Stars"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 141241,
+        "prestige": 121,
+        "teamWins": 23168,
         "showdownWins": 2637,
         "club": "RealDutch Stars"
       }
@@ -226300,6 +226964,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 106780,
+        "prestige": 94,
+        "teamWins": 14102,
+        "showdownWins": 6879,
+        "club": "RealDutch Stars"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 106780,
         "prestige": 94,
         "teamWins": 14102,
@@ -230335,6 +231007,14 @@
         "teamWins": 13145,
         "showdownWins": 5740,
         "club": "RealDutch Stars"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 122121,
+        "prestige": 110,
+        "teamWins": 13153,
+        "showdownWins": 5742,
+        "club": "RealDutch Stars"
       }
     ],
     "#RJRJRLR": [
@@ -232897,6 +233577,14 @@
         "trophies": 95325,
         "prestige": 53,
         "teamWins": 23474,
+        "showdownWins": 7147,
+        "club": "RealDutch Stars"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 95325,
+        "prestige": 53,
+        "teamWins": 23475,
         "showdownWins": 7147,
         "club": "RealDutch Stars"
       }
@@ -237129,6 +237817,14 @@
         "teamWins": 5667,
         "showdownWins": 5169,
         "club": "RealDutch Nova"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 83519,
+        "prestige": 30,
+        "teamWins": 5667,
+        "showdownWins": 5169,
+        "club": "RealDutch Nova"
       }
     ],
     "#PCQ9RQL0J": [
@@ -239198,6 +239894,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 27505,
+        "prestige": 2,
+        "teamWins": 792,
+        "showdownWins": 1094,
+        "club": "RealDutch Fight"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 27505,
         "prestige": 2,
         "teamWins": 792,
@@ -242951,6 +243655,14 @@
         "teamWins": 27340,
         "showdownWins": 4317,
         "club": "RealDutch Light"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 95107,
+        "prestige": 78,
+        "teamWins": 27344,
+        "showdownWins": 4317,
+        "club": "RealDutch Light"
       }
     ],
     "#9YLJ9L8PQ": [
@@ -244980,6 +245692,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 96002,
+        "prestige": 75,
+        "teamWins": 14010,
+        "showdownWins": 5339,
+        "club": "RealDutch Light"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 96002,
         "prestige": 75,
         "teamWins": 14010,
@@ -248152,6 +248872,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 119438,
+        "prestige": 96,
+        "teamWins": 12172,
+        "showdownWins": 4577,
+        "club": "RealDutch Glory"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 119438,
         "prestige": 96,
         "teamWins": 12172,
@@ -251737,6 +252465,14 @@
         "teamWins": 9670,
         "showdownWins": 5992,
         "club": "RealDutch Stars"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 111113,
+        "prestige": 87,
+        "teamWins": 9719,
+        "showdownWins": 5993,
+        "club": "RealDutch Stars"
       }
     ],
     "#P0U802802": [
@@ -253811,6 +254547,14 @@
         "teamWins": 16005,
         "showdownWins": 3450,
         "club": "RealDutch Light"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 85850,
+        "prestige": 49,
+        "teamWins": 16005,
+        "showdownWins": 3450,
+        "club": "RealDutch Light"
       }
     ],
     "#2889U9V0Y": [
@@ -255880,6 +256624,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 90453,
+        "prestige": 63,
+        "teamWins": 15932,
+        "showdownWins": 8522,
+        "club": "RealDutch Light"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 90453,
         "prestige": 63,
         "teamWins": 15932,
@@ -258369,6 +259121,14 @@
         "teamWins": 11642,
         "showdownWins": 5126,
         "club": "RealDutch Light"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 83504,
+        "prestige": 34,
+        "teamWins": 11642,
+        "showdownWins": 5126,
+        "club": "RealDutch Light"
       }
     ],
     "#CPRGJ8QL": [
@@ -260438,6 +261198,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 87388,
+        "prestige": 82,
+        "teamWins": 35531,
+        "showdownWins": 3530,
+        "club": "RealDutch Light"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 87388,
         "prestige": 82,
         "teamWins": 35531,
@@ -264429,6 +265197,14 @@
         "teamWins": 15569,
         "showdownWins": 2511,
         "club": "RealDutch Light"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 83259,
+        "prestige": 54,
+        "teamWins": 15569,
+        "showdownWins": 2511,
+        "club": "RealDutch Light"
       }
     ],
     "#LRGL20YLV": [
@@ -266501,6 +267277,14 @@
         "trophies": 84947,
         "prestige": 74,
         "teamWins": 15495,
+        "showdownWins": 3815,
+        "club": "RealDutch Light"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 84947,
+        "prestige": 74,
+        "teamWins": 15500,
         "showdownWins": 3815,
         "club": "RealDutch Light"
       }
@@ -269734,6 +270518,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 93787,
+        "prestige": 68,
+        "teamWins": 11907,
+        "showdownWins": 4824,
+        "club": "RealDutch Light"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 93787,
         "prestige": 68,
         "teamWins": 11907,
@@ -273325,6 +274117,14 @@
         "teamWins": 14178,
         "showdownWins": 3504,
         "club": "RealDutch Light"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 92850,
+        "prestige": 65,
+        "teamWins": 14180,
+        "showdownWins": 3505,
+        "club": "RealDutch Light"
       }
     ],
     "#GG8CRJ2QQ": [
@@ -276721,6 +277521,14 @@
         "teamWins": 2204,
         "showdownWins": 2444,
         "club": "RealDutch Light"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 55178,
+        "prestige": 30,
+        "teamWins": 2204,
+        "showdownWins": 2444,
+        "club": "RealDutch Light"
       }
     ],
     "#PUC9GGGYL": [
@@ -278702,6 +279510,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 15050,
+        "prestige": 1,
+        "teamWins": 570,
+        "showdownWins": 919,
+        "club": "RealDutch Fight"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 15050,
         "prestige": 1,
         "teamWins": 570,
@@ -280776,6 +281592,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 10230,
+        "prestige": 0,
+        "teamWins": 311,
+        "showdownWins": 503,
+        "club": "RealDutch Minis"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 10230,
         "prestige": 0,
         "teamWins": 311,
@@ -284427,6 +285251,14 @@
         "teamWins": 4169,
         "showdownWins": 3088,
         "club": "RealDutch Light"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 87856,
+        "prestige": 62,
+        "teamWins": 4169,
+        "showdownWins": 3088,
+        "club": "RealDutch Light"
       }
     ],
     "#PPR0VQY2L": [
@@ -286517,6 +287349,14 @@
         "trophies": 89101,
         "prestige": 52,
         "teamWins": 12516,
+        "showdownWins": 4454,
+        "club": "RealDutch Light"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 89108,
+        "prestige": 52,
+        "teamWins": 12524,
         "showdownWins": 4454,
         "club": "RealDutch Light"
       }
@@ -292552,6 +293392,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 80464,
+        "prestige": 58,
+        "teamWins": 9692,
+        "showdownWins": 3080,
+        "club": "RealDutch Light"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 80464,
         "prestige": 58,
         "teamWins": 9692,
@@ -300543,6 +301391,14 @@
         "teamWins": 9156,
         "showdownWins": 2962,
         "club": "RealDutch Light"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 90961,
+        "prestige": 67,
+        "teamWins": 9156,
+        "showdownWins": 2962,
+        "club": "RealDutch Light"
       }
     ],
     "#28VY8CU98": [
@@ -303403,6 +304259,14 @@
         "trophies": 67197,
         "prestige": 39,
         "teamWins": 4374,
+        "showdownWins": 2976,
+        "club": "RealDutch Nova"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 67241,
+        "prestige": 39,
+        "teamWins": 4383,
         "showdownWins": 2976,
         "club": "RealDutch Nova"
       }
@@ -309015,6 +309879,14 @@
         "teamWins": 3104,
         "showdownWins": 3682,
         "club": "RealDutch Light"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 94040,
+        "prestige": 77,
+        "teamWins": 3104,
+        "showdownWins": 3682,
+        "club": "RealDutch Light"
       }
     ],
     "#YGYV2VYPR": [
@@ -310876,6 +311748,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 30123,
+        "prestige": 16,
+        "teamWins": 3672,
+        "showdownWins": 1160,
+        "club": "RealDutch OG"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 30123,
         "prestige": 16,
         "teamWins": 3672,
@@ -312835,6 +313715,14 @@
         "teamWins": 921,
         "showdownWins": 816,
         "club": "RealDutch Fight"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 23087,
+        "prestige": 14,
+        "teamWins": 921,
+        "showdownWins": 816,
+        "club": "RealDutch Fight"
       }
     ],
     "#2RR8PVV0GP": [
@@ -314757,6 +315645,14 @@
         "teamWins": 55,
         "showdownWins": 798,
         "club": "RealDutch Fight"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 15010,
+        "prestige": 1,
+        "teamWins": 55,
+        "showdownWins": 798,
+        "club": "RealDutch Fight"
       }
     ],
     "#89PCQP2Y": [
@@ -316674,6 +317570,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 18562,
+        "prestige": 2,
+        "teamWins": 898,
+        "showdownWins": 576,
+        "club": "RealDutch Minis"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 18562,
         "prestige": 2,
         "teamWins": 898,
@@ -318748,6 +319652,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 4052,
+        "prestige": 0,
+        "teamWins": 112,
+        "showdownWins": 205,
+        "club": "RealDutch Mini2"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 4052,
         "prestige": 0,
         "teamWins": 112,
@@ -321271,6 +322183,14 @@
         "teamWins": 2407,
         "showdownWins": 2107,
         "club": "RealDutch Minis"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 28050,
+        "prestige": 4,
+        "teamWins": 2407,
+        "showdownWins": 2107,
+        "club": "RealDutch Minis"
       }
     ],
     "#YR208008": [
@@ -323340,6 +324260,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 24292,
+        "prestige": 1,
+        "teamWins": 3086,
+        "showdownWins": 1445,
+        "club": "RealDutch Minis"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 24292,
         "prestige": 1,
         "teamWins": 3086,
@@ -325419,6 +326347,14 @@
         "teamWins": 2641,
         "showdownWins": 1005,
         "club": "RealDutch Minis"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 24039,
+        "prestige": 0,
+        "teamWins": 2641,
+        "showdownWins": 1005,
+        "club": "RealDutch Minis"
       }
     ],
     "#890VYYJCQ": [
@@ -327488,6 +328424,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 24573,
+        "prestige": 0,
+        "teamWins": 2001,
+        "showdownWins": 1121,
+        "club": "RealDutch Minis"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 24573,
         "prestige": 0,
         "teamWins": 2001,
@@ -329567,6 +330511,14 @@
         "teamWins": 4761,
         "showdownWins": 171,
         "club": "RealDutch Minis"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 28126,
+        "prestige": 19,
+        "teamWins": 4761,
+        "showdownWins": 171,
+        "club": "RealDutch Minis"
       }
     ],
     "#L2VQJ0C2V": [
@@ -331636,6 +332588,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 20056,
+        "prestige": 0,
+        "teamWins": 1112,
+        "showdownWins": 1184,
+        "club": "RealDutch Fight"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 20056,
         "prestige": 0,
         "teamWins": 1112,
@@ -333715,6 +334675,14 @@
         "teamWins": 3840,
         "showdownWins": 430,
         "club": "RealDutch Minis"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 25767,
+        "prestige": 8,
+        "teamWins": 3840,
+        "showdownWins": 430,
+        "club": "RealDutch Minis"
       }
     ],
     "#9GJ9VP2GQ": [
@@ -335784,6 +336752,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 19925,
+        "prestige": 1,
+        "teamWins": 3121,
+        "showdownWins": 706,
+        "club": "RealDutch Minis"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 19925,
         "prestige": 1,
         "teamWins": 3121,
@@ -337863,6 +338839,14 @@
         "teamWins": 3764,
         "showdownWins": 1068,
         "club": "RealDutch Nova"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 56167,
+        "prestige": 25,
+        "teamWins": 3767,
+        "showdownWins": 1068,
+        "club": "RealDutch Nova"
       }
     ],
     "#LUGGY8JUG": [
@@ -339935,6 +340919,14 @@
         "trophies": 27037,
         "prestige": 18,
         "teamWins": 3108,
+        "showdownWins": 1500,
+        "club": "RealDutch Minis"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 27079,
+        "prestige": 18,
+        "teamWins": 3114,
         "showdownWins": 1500,
         "club": "RealDutch Minis"
       }
@@ -342011,6 +343003,14 @@
         "teamWins": 1269,
         "showdownWins": 743,
         "club": "RealDutch Minis"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 15996,
+        "prestige": 4,
+        "teamWins": 1269,
+        "showdownWins": 743,
+        "club": "RealDutch Minis"
       }
     ],
     "#8QYVGPRU9": [
@@ -344080,6 +345080,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 12913,
+        "prestige": 1,
+        "teamWins": 1598,
+        "showdownWins": 673,
+        "club": "RealDutch Minis"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 12913,
         "prestige": 1,
         "teamWins": 1598,
@@ -346449,6 +347457,14 @@
         "teamWins": 457,
         "showdownWins": 528,
         "club": "RealDutch Minis"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 8056,
+        "prestige": 1,
+        "teamWins": 457,
+        "showdownWins": 528,
+        "club": "RealDutch Minis"
       }
     ],
     "#2YPYG980V": [
@@ -348523,6 +349539,14 @@
         "teamWins": 948,
         "showdownWins": 106,
         "club": "RealDutch Minis"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 7058,
+        "prestige": 0,
+        "teamWins": 948,
+        "showdownWins": 106,
+        "club": "RealDutch Minis"
       }
     ],
     "#GGVG9JPLG": [
@@ -350592,6 +351616,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 7785,
+        "prestige": 2,
+        "teamWins": 706,
+        "showdownWins": 185,
+        "club": "RealDutch Minis"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 7785,
         "prestige": 2,
         "teamWins": 706,
@@ -352929,6 +353961,14 @@
         "teamWins": 1248,
         "showdownWins": 310,
         "club": "RealDutch Minis"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 7262,
+        "prestige": 1,
+        "teamWins": 1248,
+        "showdownWins": 310,
+        "club": "RealDutch Minis"
       }
     ],
     "#PUV9V0GP8": [
@@ -354702,6 +355742,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 15040,
+        "prestige": 1,
+        "teamWins": 431,
+        "showdownWins": 912,
+        "club": "RealDutch Fight"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 15040,
         "prestige": 1,
         "teamWins": 431,
@@ -356781,6 +357829,14 @@
         "teamWins": 489,
         "showdownWins": 77,
         "club": "RealDutch Minis"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 3370,
+        "prestige": 1,
+        "teamWins": 489,
+        "showdownWins": 77,
+        "club": "RealDutch Minis"
       }
     ],
     "#RRL8YGVPV": [
@@ -358850,6 +359906,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 2658,
+        "prestige": 0,
+        "teamWins": 417,
+        "showdownWins": 39,
+        "club": "RealDutch Minis"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 2658,
         "prestige": 0,
         "teamWins": 417,
@@ -360929,6 +361993,14 @@
         "teamWins": 26,
         "showdownWins": 152,
         "club": "RealDutch Mini2"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 2288,
+        "prestige": 0,
+        "teamWins": 26,
+        "showdownWins": 152,
+        "club": "RealDutch Mini2"
       }
     ],
     "#RQLRYUG2J": [
@@ -362998,6 +364070,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 2575,
+        "prestige": 2,
+        "teamWins": 103,
+        "showdownWins": 161,
+        "club": "RealDutch Minis"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 2575,
         "prestige": 2,
         "teamWins": 103,
@@ -365077,6 +366157,14 @@
         "teamWins": 59,
         "showdownWins": 30,
         "club": "RealDutch Minis"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 1216,
+        "prestige": 0,
+        "teamWins": 59,
+        "showdownWins": 30,
+        "club": "RealDutch Minis"
       }
     ],
     "#GVQ8CR22V": [
@@ -367146,6 +368234,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 14019,
+        "prestige": 0,
+        "teamWins": 3411,
+        "showdownWins": 313,
+        "club": "RealDutch Mini2"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 14019,
         "prestige": 0,
         "teamWins": 3411,
@@ -369225,6 +370321,14 @@
         "teamWins": 949,
         "showdownWins": 365,
         "club": "RealDutch Mini2"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 10966,
+        "prestige": 0,
+        "teamWins": 949,
+        "showdownWins": 365,
+        "club": "RealDutch Mini2"
       }
     ],
     "#298PRYPLV": [
@@ -371194,6 +372298,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 15030,
+        "prestige": 1,
+        "teamWins": 501,
+        "showdownWins": 981,
+        "club": "RealDutch Fight"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 15030,
         "prestige": 1,
         "teamWins": 501,
@@ -373470,6 +374582,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 3040,
+        "prestige": 1,
+        "teamWins": 490,
+        "showdownWins": 14,
+        "club": "RealDutch Mini2"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 3040,
         "prestige": 1,
         "teamWins": 490,
@@ -375953,6 +377073,14 @@
         "teamWins": 31,
         "showdownWins": 99,
         "club": "RealDutch Mini2"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 1842,
+        "prestige": 0,
+        "teamWins": 31,
+        "showdownWins": 99,
+        "club": "RealDutch Mini2"
       }
     ],
     "#RUJ9GG82J": [
@@ -378022,6 +379150,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 1827,
+        "prestige": 0,
+        "teamWins": 34,
+        "showdownWins": 95,
+        "club": "RealDutch Mini2"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 1827,
         "prestige": 0,
         "teamWins": 34,
@@ -380101,6 +381237,14 @@
         "teamWins": 9,
         "showdownWins": 62,
         "club": "RealDutch Mini2"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 1584,
+        "prestige": 0,
+        "teamWins": 9,
+        "showdownWins": 62,
+        "club": "RealDutch Mini2"
       }
     ],
     "#J0GRU82PP": [
@@ -382170,6 +383314,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 888,
+        "prestige": 0,
+        "teamWins": 31,
+        "showdownWins": 21,
+        "club": "RealDutch Mini2"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 888,
         "prestige": 0,
         "teamWins": 31,
@@ -384249,6 +385401,14 @@
         "teamWins": 29,
         "showdownWins": 14,
         "club": "RealDutch Mini2"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 556,
+        "prestige": 0,
+        "teamWins": 29,
+        "showdownWins": 14,
+        "club": "RealDutch Mini2"
       }
     ],
     "#RUCPYPCPQ": [
@@ -386318,6 +387478,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 904,
+        "prestige": 0,
+        "teamWins": 14,
+        "showdownWins": 46,
+        "club": "RealDutch Mini2"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 904,
         "prestige": 0,
         "teamWins": 14,
@@ -388397,6 +389565,14 @@
         "teamWins": 35,
         "showdownWins": 12,
         "club": "RealDutch Mini2"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 523,
+        "prestige": 0,
+        "teamWins": 35,
+        "showdownWins": 12,
+        "club": "RealDutch Mini2"
       }
     ],
     "#J0R2CRJ8Q": [
@@ -390466,6 +391642,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 451,
+        "prestige": 0,
+        "teamWins": 13,
+        "showdownWins": 24,
+        "club": "RealDutch Mini2"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 451,
         "prestige": 0,
         "teamWins": 13,
@@ -392545,6 +393729,14 @@
         "teamWins": 27,
         "showdownWins": 8,
         "club": "RealDutch Mini2"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 407,
+        "prestige": 0,
+        "teamWins": 27,
+        "showdownWins": 8,
+        "club": "RealDutch Mini2"
       }
     ],
     "#2LC990PRG0": [
@@ -394614,6 +395806,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 404,
+        "prestige": 0,
+        "teamWins": 0,
+        "showdownWins": 29,
+        "club": "RealDutch Mini2"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 404,
         "prestige": 0,
         "teamWins": 0,
@@ -396693,6 +397893,14 @@
         "teamWins": 17,
         "showdownWins": 14,
         "club": "RealDutch Mini2"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 386,
+        "prestige": 0,
+        "teamWins": 17,
+        "showdownWins": 14,
+        "club": "RealDutch Mini2"
       }
     ],
     "#J88VPUU2Y": [
@@ -398762,6 +399970,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 414,
+        "prestige": 0,
+        "teamWins": 0,
+        "showdownWins": 20,
+        "club": "RealDutch Mini2"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 414,
         "prestige": 0,
         "teamWins": 0,
@@ -402333,6 +403549,14 @@
         "teamWins": 16161,
         "showdownWins": 6477,
         "club": "RealDutch OG"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 73796,
+        "prestige": 10,
+        "teamWins": 16161,
+        "showdownWins": 6477,
+        "club": "RealDutch OG"
       }
     ],
     "#2R99C0JP": [
@@ -404407,6 +405631,14 @@
         "teamWins": 12300,
         "showdownWins": 7621,
         "club": "RealDutch OG"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 81167,
+        "prestige": 53,
+        "teamWins": 12300,
+        "showdownWins": 7621,
+        "club": "RealDutch OG"
       }
     ],
     "#80QCP2JY": [
@@ -406476,6 +407708,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 66636,
+        "prestige": 10,
+        "teamWins": 11391,
+        "showdownWins": 2450,
+        "club": "RealDutch OG"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 66636,
         "prestige": 10,
         "teamWins": 11391,
@@ -408725,6 +409965,14 @@
         "teamWins": 27578,
         "showdownWins": 5201,
         "club": "RealDutch Light"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 121172,
+        "prestige": 98,
+        "teamWins": 27592,
+        "showdownWins": 5201,
+        "club": "RealDutch Light"
       }
     ],
     "#22R20Q0LP": [
@@ -410794,6 +412042,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 80673,
+        "prestige": 41,
+        "teamWins": 23668,
+        "showdownWins": 1274,
+        "club": "RealDutch OG"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 80673,
         "prestige": 41,
         "teamWins": 23668,
@@ -412873,6 +414129,14 @@
         "teamWins": 12608,
         "showdownWins": 5315,
         "club": "RealDutch OG"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 70746,
+        "prestige": 42,
+        "teamWins": 12608,
+        "showdownWins": 5315,
+        "club": "RealDutch OG"
       }
     ],
     "#J8CQJ0Y0": [
@@ -414947,6 +416211,14 @@
         "teamWins": 10271,
         "showdownWins": 3440,
         "club": "RealDutch OG"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 63598,
+        "prestige": 37,
+        "teamWins": 10290,
+        "showdownWins": 3440,
+        "club": "RealDutch OG"
       }
     ],
     "#2282VJJRL": [
@@ -417016,6 +418288,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 61956,
+        "prestige": 17,
+        "teamWins": 7117,
+        "showdownWins": 3923,
+        "club": "RealDutch OG"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 61956,
         "prestige": 17,
         "teamWins": 7117,
@@ -419095,6 +420375,14 @@
         "teamWins": 6856,
         "showdownWins": 2185,
         "club": "RealDutch OG"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 59446,
+        "prestige": 15,
+        "teamWins": 6859,
+        "showdownWins": 2185,
+        "club": "RealDutch OG"
       }
     ],
     "#Q890PY9": [
@@ -421169,6 +422457,14 @@
         "teamWins": 9170,
         "showdownWins": 4849,
         "club": "RealDutch OG"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 51943,
+        "prestige": 18,
+        "teamWins": 9173,
+        "showdownWins": 4849,
+        "club": "RealDutch OG"
       }
     ],
     "#2LQQJJLV9": [
@@ -423238,6 +424534,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 45246,
+        "prestige": 5,
+        "teamWins": 4046,
+        "showdownWins": 2814,
+        "club": "RealDutch OG"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 45246,
         "prestige": 5,
         "teamWins": 4046,
@@ -425317,6 +426621,14 @@
         "teamWins": 4918,
         "showdownWins": 2941,
         "club": "RealDutch OG"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 41778,
+        "prestige": 2,
+        "teamWins": 4918,
+        "showdownWins": 2941,
+        "club": "RealDutch OG"
       }
     ],
     "#2J8YP82UP": [
@@ -427391,6 +428703,14 @@
         "teamWins": 13482,
         "showdownWins": 5300,
         "club": "RealDutch OG"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 46103,
+        "prestige": 6,
+        "teamWins": 13493,
+        "showdownWins": 5306,
+        "club": "RealDutch OG"
       }
     ],
     "#8LQGLY909": [
@@ -429460,6 +430780,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 35434,
+        "prestige": 19,
+        "teamWins": 6525,
+        "showdownWins": 1694,
+        "club": "RealDutch OG"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 35434,
         "prestige": 19,
         "teamWins": 6525,
@@ -431539,6 +432867,14 @@
         "teamWins": 4178,
         "showdownWins": 1152,
         "club": "RealDutch Nova"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 47772,
+        "prestige": 15,
+        "teamWins": 4178,
+        "showdownWins": 1154,
+        "club": "RealDutch Nova"
       }
     ],
     "#UJUUCQ0R": [
@@ -433608,6 +434944,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 27717,
+        "prestige": 0,
+        "teamWins": 3371,
+        "showdownWins": 1551,
+        "club": "RealDutch OG"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 27717,
         "prestige": 0,
         "teamWins": 3371,
@@ -435945,6 +437289,14 @@
         "teamWins": 2736,
         "showdownWins": 1671,
         "club": "RealDutch OG"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 22038,
+        "prestige": 0,
+        "teamWins": 2736,
+        "showdownWins": 1671,
+        "club": "RealDutch OG"
       }
     ],
     "#PPU98Q8UC": [
@@ -438014,6 +439366,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 23186,
+        "prestige": 3,
+        "teamWins": 1103,
+        "showdownWins": 1446,
+        "club": "RealDutch OG"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 23186,
         "prestige": 3,
         "teamWins": 1103,
@@ -440167,6 +441527,14 @@
         "teamWins": 1297,
         "showdownWins": 1038,
         "club": "RealDutch OG"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 24477,
+        "prestige": 6,
+        "teamWins": 1297,
+        "showdownWins": 1038,
+        "club": "RealDutch OG"
       }
     ],
     "#992LCL0Y": [
@@ -442241,6 +443609,14 @@
         "teamWins": 2636,
         "showdownWins": 1218,
         "club": "RealDutch OG"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 17678,
+        "prestige": 0,
+        "teamWins": 2636,
+        "showdownWins": 1218,
+        "club": "RealDutch OG"
       }
     ],
     "#298R2UYUJ": [
@@ -444310,6 +445686,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 16410,
+        "prestige": 1,
+        "teamWins": 2654,
+        "showdownWins": 570,
+        "club": "RealDutch OG"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 16410,
         "prestige": 1,
         "teamWins": 2654,
@@ -447551,6 +448935,14 @@
         "teamWins": 589,
         "showdownWins": 109,
         "club": "RealDutch OG"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 5109,
+        "prestige": 0,
+        "teamWins": 589,
+        "showdownWins": 109,
+        "club": "RealDutch OG"
       }
     ],
     "#2RJUJGP292": [
@@ -448396,6 +449788,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 15020,
+        "prestige": 1,
+        "teamWins": 55,
+        "showdownWins": 676,
+        "club": "RealDutch Fight"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 15020,
         "prestige": 1,
         "teamWins": 55,
@@ -450470,6 +451870,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 1108,
+        "prestige": 0,
+        "teamWins": 10,
+        "showdownWins": 80,
+        "club": "RealDutch OG"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 1108,
         "prestige": 0,
         "teamWins": 10,
@@ -455389,6 +456797,14 @@
         "teamWins": 24537,
         "showdownWins": 4009,
         "club": "RealDutch II"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 124428,
+        "prestige": 101,
+        "teamWins": 24537,
+        "showdownWins": 4009,
+        "club": "RealDutch II"
       }
     ],
     "#9LYY0UGVY": [
@@ -457499,6 +458915,14 @@
         "teamWins": 3951,
         "showdownWins": 3348,
         "club": "RealDutch Fight"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 40854,
+        "prestige": 12,
+        "teamWins": 3951,
+        "showdownWins": 3348,
+        "club": "RealDutch Fight"
       }
     ],
     "#2J0G8R9C8R": [
@@ -459380,6 +460804,14 @@
         "prestige": 14,
         "teamWins": 99,
         "showdownWins": 1914,
+        "club": "RealDutch Nova"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 42044,
+        "prestige": 15,
+        "teamWins": 99,
+        "showdownWins": 1981,
         "club": "RealDutch Nova"
       }
     ],
@@ -465327,6 +466759,14 @@
         "teamWins": 27842,
         "showdownWins": 6322,
         "club": "RealDutch II"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 109179,
+        "prestige": 97,
+        "teamWins": 27842,
+        "showdownWins": 6322,
+        "club": "RealDutch II"
       }
     ],
     "#CG0VU8J8": [
@@ -467364,6 +468804,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 134202,
+        "prestige": 115,
+        "teamWins": 14387,
+        "showdownWins": 7252,
+        "club": "RealDutch Force"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 134202,
         "prestige": 115,
         "teamWins": 14387,
@@ -473077,6 +474525,14 @@
         "trophies": 79767,
         "prestige": 58,
         "teamWins": 10685,
+        "showdownWins": 1183,
+        "club": "RealDutch Nova"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 79925,
+        "prestige": 58,
+        "teamWins": 10701,
         "showdownWins": 1183,
         "club": "RealDutch Nova"
       }
@@ -494683,6 +496139,14 @@
         "teamWins": 20487,
         "showdownWins": 4133,
         "club": "RealDutch II"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 113215,
+        "prestige": 111,
+        "teamWins": 20487,
+        "showdownWins": 4133,
+        "club": "RealDutch II"
       }
     ],
     "#QYG8QC98P": [
@@ -496664,6 +498128,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 131050,
+        "prestige": 123,
+        "teamWins": 5690,
+        "showdownWins": 5676,
+        "club": "RealDutch Glory"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 131050,
         "prestige": 123,
         "teamWins": 5690,
@@ -500131,6 +501603,14 @@
         "teamWins": 10161,
         "showdownWins": 7905,
         "club": "RealDutch II"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 125552,
+        "prestige": 116,
+        "teamWins": 10161,
+        "showdownWins": 7905,
+        "club": "RealDutch II"
       }
     ],
     "#PYCU9JC9": [
@@ -502572,6 +504052,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 38124,
+        "prestige": 12,
+        "teamWins": 3532,
+        "showdownWins": 1878,
+        "club": "RealDutch OG"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 38124,
         "prestige": 12,
         "teamWins": 3532,
@@ -507597,6 +509085,14 @@
         "teamWins": 2594,
         "showdownWins": 492,
         "club": "RealDutch Minis"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 22773,
+        "prestige": 7,
+        "teamWins": 2594,
+        "showdownWins": 492,
+        "club": "RealDutch Minis"
       }
     ],
     "#99CP08GUU": [
@@ -509798,6 +511294,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 6350,
+        "prestige": 0,
+        "teamWins": 294,
+        "showdownWins": 276,
+        "club": "RealDutch Minis"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 6350,
         "prestige": 0,
         "teamWins": 294,
@@ -512693,6 +514197,14 @@
         "teamWins": 24082,
         "showdownWins": 6610,
         "club": "RealDutch"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 136437,
+        "prestige": 123,
+        "teamWins": 24082,
+        "showdownWins": 6610,
+        "club": "RealDutch"
       }
     ],
     "#Y0Q0QLVJR": [
@@ -515442,6 +516954,14 @@
         "prestige": 65,
         "teamWins": 9772,
         "showdownWins": 3427,
+        "club": "RealDutch Light"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 93546,
+        "prestige": 65,
+        "teamWins": 9784,
+        "showdownWins": 3428,
         "club": "RealDutch Light"
       }
     ],
@@ -520021,6 +521541,14 @@
         "teamWins": 2630,
         "showdownWins": 1725,
         "club": "RealDutch Minis"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 36289,
+        "prestige": 0,
+        "teamWins": 2630,
+        "showdownWins": 1725,
+        "club": "RealDutch Minis"
       }
     ],
     "#P9G8J22U8": [
@@ -522035,6 +523563,14 @@
         "trophies": 125204,
         "prestige": 118,
         "teamWins": 18082,
+        "showdownWins": 2696,
+        "club": "RealDutch Force"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 125352,
+        "prestige": 118,
+        "teamWins": 18116,
         "showdownWins": 2696,
         "club": "RealDutch Force"
       }
@@ -525181,6 +526717,14 @@
         "teamWins": 16609,
         "showdownWins": 8621,
         "club": "RealDutch"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 131672,
+        "prestige": 112,
+        "teamWins": 16609,
+        "showdownWins": 8621,
+        "club": "RealDutch"
       }
     ],
     "#YPYV002CL": [
@@ -527065,6 +528609,14 @@
         "teamWins": 2,
         "showdownWins": 75,
         "club": "RealDutch Minis"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 1107,
+        "prestige": 0,
+        "teamWins": 2,
+        "showdownWins": 75,
+        "club": "RealDutch Minis"
       }
     ],
     "#2RR8YRJLQ0": [
@@ -528894,6 +530446,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 1104,
+        "prestige": 0,
+        "teamWins": 0,
+        "showdownWins": 68,
+        "club": "RealDutch Mini2"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 1104,
         "prestige": 0,
         "teamWins": 0,
@@ -530767,6 +532327,14 @@
         "teamWins": 23012,
         "showdownWins": 8098,
         "club": "RealDutch II"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 117621,
+        "prestige": 100,
+        "teamWins": 23013,
+        "showdownWins": 8105,
+        "club": "RealDutch II"
       }
     ],
     "#UJPGYY82": [
@@ -532079,6 +533647,14 @@
         "trophies": 132829,
         "prestige": 120,
         "teamWins": 18290,
+        "showdownWins": 10606,
+        "club": "RealDutch"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 132819,
+        "prestige": 120,
+        "teamWins": 18293,
         "showdownWins": 10606,
         "club": "RealDutch"
       }
@@ -533894,6 +535470,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 125006,
+        "prestige": 113,
+        "teamWins": 15407,
+        "showdownWins": 6721,
+        "club": "RealDutch II"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 125006,
         "prestige": 113,
         "teamWins": 15407,
@@ -537917,6 +539501,14 @@
         "teamWins": 3169,
         "showdownWins": 951,
         "club": "RealDutch Fight"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 28656,
+        "prestige": 14,
+        "teamWins": 3169,
+        "showdownWins": 951,
+        "club": "RealDutch Fight"
       }
     ],
     "#GPCGQ9PCC": [
@@ -539737,6 +541329,14 @@
         "teamWins": 2067,
         "showdownWins": 3307,
         "club": "RealDutch Fight"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 52808,
+        "prestige": 26,
+        "teamWins": 2067,
+        "showdownWins": 3307,
+        "club": "RealDutch Fight"
       }
     ],
     "#202U2RPVJ": [
@@ -541542,6 +543142,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 44072,
+        "prestige": 11,
+        "teamWins": 5521,
+        "showdownWins": 1576,
+        "club": "RealDutch Fight"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 44072,
         "prestige": 11,
         "teamWins": 5521,
@@ -543426,6 +545034,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 11415,
+        "prestige": 0,
+        "teamWins": 830,
+        "showdownWins": 1011,
+        "club": "RealDutch Minis"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 11415,
         "prestige": 0,
         "teamWins": 830,
@@ -546791,6 +548407,14 @@
         "trophies": 118760,
         "prestige": 112,
         "teamWins": 13548,
+        "showdownWins": 3612,
+        "club": "RealDutch Glory"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 118760,
+        "prestige": 112,
+        "teamWins": 13549,
         "showdownWins": 3612,
         "club": "RealDutch Glory"
       }
@@ -552983,6 +554607,14 @@
         "teamWins": 46,
         "showdownWins": 674,
         "club": "RealDutch Fight"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 15058,
+        "prestige": 0,
+        "teamWins": 46,
+        "showdownWins": 674,
+        "club": "RealDutch Fight"
       }
     ],
     "#29R222PJ2": [
@@ -555136,6 +556768,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 129974,
+        "prestige": 110,
+        "teamWins": 20556,
+        "showdownWins": 6274,
+        "club": "RealDutch II"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 129974,
         "prestige": 110,
         "teamWins": 20556,
@@ -559950,6 +561590,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 103843,
+        "prestige": 87,
+        "teamWins": 9968,
+        "showdownWins": 8286,
+        "club": "RealDutch Light"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 103843,
         "prestige": 87,
         "teamWins": 9968,
@@ -569945,6 +571593,14 @@
         "teamWins": 7232,
         "showdownWins": 8526,
         "club": "RealDutch II"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 124463,
+        "prestige": 115,
+        "teamWins": 7232,
+        "showdownWins": 8526,
+        "club": "RealDutch II"
       }
     ],
     "#2LQJUL0GG": [
@@ -573755,6 +575411,14 @@
         "teamWins": 13682,
         "showdownWins": 3955,
         "club": "RealDutch Stars"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 119714,
+        "prestige": 98,
+        "teamWins": 13693,
+        "showdownWins": 3955,
+        "club": "RealDutch Stars"
       }
     ],
     "#9PY0UJGV2": [
@@ -576449,6 +578113,14 @@
         "teamWins": 0,
         "showdownWins": 2,
         "club": "RealDutch Mini2"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 2529,
+        "prestige": 2,
+        "teamWins": 0,
+        "showdownWins": 2,
+        "club": "RealDutch Mini2"
       }
     ],
     "#9YPG9UQLV": [
@@ -578110,6 +579782,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 114122,
+        "prestige": 104,
+        "teamWins": 14898,
+        "showdownWins": 2156,
+        "club": "RealDutch II"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 114122,
         "prestige": 104,
         "teamWins": 14898,
@@ -582219,6 +583899,14 @@
         "teamWins": 77,
         "showdownWins": 39,
         "club": "RealDutch Minis"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 1397,
+        "prestige": 0,
+        "teamWins": 77,
+        "showdownWins": 39,
+        "club": "RealDutch Minis"
       }
     ],
     "#282LGG2GU": [
@@ -583851,6 +585539,14 @@
         "trophies": 96181,
         "prestige": 69,
         "teamWins": 25606,
+        "showdownWins": 4269,
+        "club": "RealDutch OG"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 96202,
+        "prestige": 69,
+        "teamWins": 25608,
         "showdownWins": 4269,
         "club": "RealDutch OG"
       }
@@ -587606,6 +589302,14 @@
         "prestige": 122,
         "teamWins": 18614,
         "showdownWins": 5128,
+        "club": "RealDutch Force"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 132345,
+        "prestige": 122,
+        "teamWins": 18632,
+        "showdownWins": 5129,
         "club": "RealDutch Force"
       }
     ],
@@ -592717,6 +594421,14 @@
         "teamWins": 32789,
         "showdownWins": 712,
         "club": "RealDutch"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 137554,
+        "prestige": 118,
+        "teamWins": 32819,
+        "showdownWins": 712,
+        "club": "RealDutch"
       }
     ],
     "#2CYJ22GUG": [
@@ -594396,6 +596108,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 85620,
+        "prestige": 47,
+        "teamWins": 24897,
+        "showdownWins": 4628,
+        "club": "RealDutch Light"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 85620,
         "prestige": 47,
         "teamWins": 24897,
@@ -598463,6 +600183,14 @@
         "teamWins": 29343,
         "showdownWins": 3168,
         "club": "RealDutch"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 128060,
+        "prestige": 117,
+        "teamWins": 29350,
+        "showdownWins": 3168,
+        "club": "RealDutch"
       }
     ],
     "#UGGPRVL": [
@@ -600328,6 +602056,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 13830,
+        "prestige": 8,
+        "teamWins": 415,
+        "showdownWins": 682,
+        "club": "RealDutch Minis"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 13830,
         "prestige": 8,
         "teamWins": 415,
@@ -603671,6 +605407,14 @@
         "teamWins": 4096,
         "showdownWins": 1848,
         "club": "RealDutch Fight"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 60858,
+        "prestige": 25,
+        "teamWins": 4096,
+        "showdownWins": 1859,
+        "club": "RealDutch Fight"
       }
     ],
     "#9P8PU0G92": [
@@ -605625,6 +607369,14 @@
         "trophies": 152904,
         "prestige": 120,
         "teamWins": 15309,
+        "showdownWins": 8364,
+        "club": "RealDutch"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 152916,
+        "prestige": 120,
+        "teamWins": 15315,
         "showdownWins": 8364,
         "club": "RealDutch"
       }
@@ -607844,6 +609596,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 3600,
+        "prestige": 0,
+        "teamWins": 150,
+        "showdownWins": 92,
+        "club": "RealDutch Minis"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 3600,
         "prestige": 0,
         "teamWins": 150,
@@ -610593,6 +612353,14 @@
         "teamWins": 13550,
         "showdownWins": 6314,
         "club": "RealDutch II"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 116433,
+        "prestige": 103,
+        "teamWins": 13561,
+        "showdownWins": 6314,
+        "club": "RealDutch II"
       }
     ],
     "#2G0QV0028": [
@@ -613236,6 +615004,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 105134,
+        "prestige": 75,
+        "teamWins": 14572,
+        "showdownWins": 5567,
+        "club": "RealDutch Light"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 105134,
         "prestige": 75,
         "teamWins": 14572,
@@ -615919,6 +617695,14 @@
         "teamWins": 15768,
         "showdownWins": 5151,
         "club": "RealDutch Light"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 73984,
+        "prestige": 41,
+        "teamWins": 15776,
+        "showdownWins": 5151,
+        "club": "RealDutch Light"
       }
     ],
     "#9VQRV9CJ8": [
@@ -618359,6 +620143,14 @@
         "teamWins": 14172,
         "showdownWins": 4371,
         "club": "RealDutch Force"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 127082,
+        "prestige": 96,
+        "teamWins": 14174,
+        "showdownWins": 4371,
+        "club": "RealDutch Force"
       }
     ],
     "#YLLPJCY": [
@@ -619639,6 +621431,14 @@
         "trophies": 164597,
         "prestige": 134,
         "teamWins": 35038,
+        "showdownWins": 3817,
+        "club": "RealDutch"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 165518,
+        "prestige": 135,
+        "teamWins": 35105,
         "showdownWins": 3817,
         "club": "RealDutch"
       }
@@ -621236,6 +623036,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 121807,
+        "prestige": 109,
+        "teamWins": 14168,
+        "showdownWins": 3892,
+        "club": "RealDutch Stars"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 121807,
         "prestige": 109,
         "teamWins": 14168,
@@ -626391,6 +628199,14 @@
         "teamWins": 14483,
         "showdownWins": 4905,
         "club": "RealDutch Elite"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 104476,
+        "prestige": 75,
+        "teamWins": 14483,
+        "showdownWins": 4905,
+        "club": "RealDutch Elite"
       }
     ],
     "#9CP2JP08Q": [
@@ -627567,6 +629383,14 @@
         "trophies": 86274,
         "prestige": 50,
         "teamWins": 16595,
+        "showdownWins": 4195,
+        "club": "RealDutch Light"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 86280,
+        "prestige": 50,
+        "teamWins": 16597,
         "showdownWins": 4195,
         "club": "RealDutch Light"
       }
@@ -628925,6 +630749,14 @@
         "trophies": 108786,
         "prestige": 95,
         "teamWins": 22640,
+        "showdownWins": 7452,
+        "club": "RealDutch Stars"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 108875,
+        "prestige": 95,
+        "teamWins": 22648,
         "showdownWins": 7452,
         "club": "RealDutch Stars"
       }
@@ -631234,6 +633066,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 30975,
+        "prestige": 0,
+        "teamWins": 15213,
+        "showdownWins": 2992,
+        "club": "RealDutch OG"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 30975,
         "prestige": 0,
         "teamWins": 15213,
@@ -634713,6 +636553,14 @@
         "teamWins": 2875,
         "showdownWins": 540,
         "club": "RealDutch Fight"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 16793,
+        "prestige": 0,
+        "teamWins": 2875,
+        "showdownWins": 540,
+        "club": "RealDutch Fight"
       }
     ],
     "#9QC22CLQY": [
@@ -635753,6 +637601,14 @@
         "trophies": 144638,
         "prestige": 115,
         "teamWins": 13951,
+        "showdownWins": 8505,
+        "club": "RealDutch"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 144804,
+        "prestige": 115,
+        "teamWins": 13995,
         "showdownWins": 8505,
         "club": "RealDutch"
       }
@@ -636874,6 +638730,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 153666,
+        "prestige": 133,
+        "teamWins": 62056,
+        "showdownWins": 13479,
+        "club": "RealDutch"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 153666,
         "prestige": 133,
         "teamWins": 62056,
@@ -639037,6 +640901,14 @@
         "teamWins": 4723,
         "showdownWins": 3125,
         "club": "RealDutch Nova"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 53805,
+        "prestige": 24,
+        "teamWins": 4723,
+        "showdownWins": 3125,
+        "club": "RealDutch Nova"
       }
     ],
     "#220PP09GG": [
@@ -640172,6 +642044,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 64239,
+        "prestige": 37,
+        "teamWins": 7603,
+        "showdownWins": 2372,
+        "club": "RealDutch Nova"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 64239,
         "prestige": 37,
         "teamWins": 7603,
@@ -641686,6 +643566,14 @@
         "prestige": 77,
         "teamWins": 7970,
         "showdownWins": 3465,
+        "club": "RealDutch Light"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 97553,
+        "prestige": 77,
+        "teamWins": 7985,
+        "showdownWins": 3466,
         "club": "RealDutch Light"
       }
     ],
@@ -643543,6 +645431,14 @@
         "teamWins": 28814,
         "showdownWins": 5982,
         "club": "RealDutch Elite"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 139562,
+        "prestige": 122,
+        "teamWins": 28828,
+        "showdownWins": 5990,
+        "club": "RealDutch Elite"
       }
     ],
     "#88VCRY8R8": [
@@ -645071,6 +646967,14 @@
         "teamWins": 33133,
         "showdownWins": 6827,
         "club": "RealDutch"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 142803,
+        "prestige": 129,
+        "teamWins": 33139,
+        "showdownWins": 6827,
+        "club": "RealDutch"
       }
     ],
     "#QLG2GL92G": [
@@ -646170,6 +648074,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 161386,
+        "prestige": 113,
+        "teamWins": 38681,
+        "showdownWins": 2108,
+        "club": "RealDutch"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 161386,
         "prestige": 113,
         "teamWins": 38681,
@@ -647583,6 +649495,14 @@
         "teamWins": 2094,
         "showdownWins": 1721,
         "club": "RealDutch Fight"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 36991,
+        "prestige": 16,
+        "teamWins": 2094,
+        "showdownWins": 1727,
+        "club": "RealDutch Fight"
       }
     ],
     "#L0GPGJGVG": [
@@ -648975,6 +650895,14 @@
         "teamWins": 2390,
         "showdownWins": 964,
         "club": "RealDutch Fight"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 33687,
+        "prestige": 0,
+        "teamWins": 2390,
+        "showdownWins": 964,
+        "club": "RealDutch Fight"
       }
     ],
     "#L0YYCJVU": [
@@ -649729,6 +651657,14 @@
         "teamWins": 39619,
         "showdownWins": 4250,
         "club": "RealDutch Glory"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 112717,
+        "prestige": 101,
+        "teamWins": 39658,
+        "showdownWins": 4250,
+        "club": "RealDutch Glory"
       }
     ],
     "#2L8GRLUGG": [
@@ -650474,6 +652410,14 @@
         "prestige": 111,
         "teamWins": 26245,
         "showdownWins": 5160,
+        "club": "RealDutch Elite"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 114759,
+        "prestige": 111,
+        "teamWins": 26245,
+        "showdownWins": 5163,
         "club": "RealDutch Elite"
       }
     ],
@@ -651471,6 +653415,14 @@
         "teamWins": 2781,
         "showdownWins": 2846,
         "club": "RealDutch Fight"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 56358,
+        "prestige": 21,
+        "teamWins": 2787,
+        "showdownWins": 2848,
+        "club": "RealDutch Fight"
       }
     ],
     "#922VQC92": [
@@ -652199,6 +654151,14 @@
         "trophies": 126968,
         "prestige": 113,
         "teamWins": 28831,
+        "showdownWins": 4767,
+        "club": "RealDutch Force"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 127009,
+        "prestige": 113,
+        "teamWins": 28841,
         "showdownWins": 4767,
         "club": "RealDutch Force"
       }
@@ -653005,6 +654965,14 @@
         "teamWins": 4046,
         "showdownWins": 1634,
         "club": "RealDutch Fight"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 53903,
+        "prestige": 16,
+        "teamWins": 4046,
+        "showdownWins": 1634,
+        "club": "RealDutch Fight"
       }
     ],
     "#CUQRP9UV": [
@@ -653702,6 +655670,14 @@
         "prestige": 110,
         "teamWins": 6046,
         "showdownWins": 4042,
+        "club": "RealDutch Elite"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 113345,
+        "prestige": 110,
+        "teamWins": 6048,
+        "showdownWins": 4043,
         "club": "RealDutch Elite"
       }
     ],
@@ -654533,6 +656509,14 @@
         "teamWins": 19700,
         "showdownWins": 6032,
         "club": "RealDutch Light"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 116046,
+        "prestige": 113,
+        "teamWins": 19709,
+        "showdownWins": 6065,
+        "club": "RealDutch Light"
       }
     ],
     "#QJ29PPP": [
@@ -655226,6 +657210,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 85328,
+        "prestige": 66,
+        "teamWins": 28926,
+        "showdownWins": 7486,
+        "club": "RealDutch OG"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 85328,
         "prestige": 66,
         "teamWins": 28926,
@@ -657151,6 +659143,14 @@
         "teamWins": 7094,
         "showdownWins": 5877,
         "club": "RealDutch Force"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 111669,
+        "prestige": 78,
+        "teamWins": 7133,
+        "showdownWins": 5879,
+        "club": "RealDutch Force"
       }
     ],
     "#9C2G2L9CP": [
@@ -657832,6 +659832,14 @@
         "prestige": 119,
         "teamWins": 16505,
         "showdownWins": 8135,
+        "club": "RealDutch Glory"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 142183,
+        "prestige": 119,
+        "teamWins": 16509,
+        "showdownWins": 8139,
         "club": "RealDutch Glory"
       }
     ],
@@ -661867,6 +663875,14 @@
         "teamWins": 18205,
         "showdownWins": 1988,
         "club": "RealDutch Elite"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 96754,
+        "prestige": 82,
+        "teamWins": 18205,
+        "showdownWins": 1988,
+        "club": "RealDutch Elite"
       }
     ],
     "#2UYVGCRCVC": [
@@ -662737,6 +664753,14 @@
         "teamWins": 15490,
         "showdownWins": 3395,
         "club": "RealDutch II"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 102737,
+        "prestige": 91,
+        "teamWins": 15490,
+        "showdownWins": 3401,
+        "club": "RealDutch II"
       }
     ],
     "#LURLQL9L": [
@@ -663313,6 +665337,14 @@
         "trophies": 143549,
         "prestige": 116,
         "teamWins": 56521,
+        "showdownWins": 3856,
+        "club": "RealDutch"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 144015,
+        "prestige": 117,
+        "teamWins": 56575,
         "showdownWins": 3856,
         "club": "RealDutch"
       }
@@ -663903,6 +665935,14 @@
         "trophies": 109611,
         "prestige": 81,
         "teamWins": 11004,
+        "showdownWins": 3826,
+        "club": "RealDutch Force"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 109640,
+        "prestige": 81,
+        "teamWins": 11007,
         "showdownWins": 3826,
         "club": "RealDutch Force"
       }
@@ -664512,6 +666552,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 35676,
+        "prestige": 9,
+        "teamWins": 1935,
+        "showdownWins": 1446,
+        "club": "RealDutch Nova"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 35676,
         "prestige": 9,
         "teamWins": 1935,
@@ -665364,6 +667412,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 107949,
+        "prestige": 102,
+        "teamWins": 11417,
+        "showdownWins": 3917,
+        "club": "RealDutch Glory"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 107949,
         "prestige": 102,
         "teamWins": 11417,
@@ -666633,6 +668689,14 @@
         "teamWins": 11337,
         "showdownWins": 4473,
         "club": "RealDutch Nova"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 60817,
+        "prestige": 28,
+        "teamWins": 11342,
+        "showdownWins": 4478,
+        "club": "RealDutch Nova"
       }
     ],
     "#8VL20P2R2": [
@@ -667215,6 +669279,14 @@
         "teamWins": 1293,
         "showdownWins": 2022,
         "club": "RealDutch Nova"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 34764,
+        "prestige": 17,
+        "teamWins": 1293,
+        "showdownWins": 2022,
+        "club": "RealDutch Nova"
       }
     ],
     "#222QPPJLPR": [
@@ -667753,6 +669825,14 @@
         "teamWins": 1896,
         "showdownWins": 1210,
         "club": "RealDutch Fight"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 30626,
+        "prestige": 17,
+        "teamWins": 1900,
+        "showdownWins": 1210,
+        "club": "RealDutch Fight"
       }
     ],
     "#GVJY0PV0": [
@@ -668286,6 +670366,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 19029,
+        "prestige": 0,
+        "teamWins": 2023,
+        "showdownWins": 756,
+        "club": "RealDutch Fight"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 19029,
         "prestige": 0,
         "teamWins": 2023,
@@ -669461,6 +671549,14 @@
         "teamWins": 1524,
         "showdownWins": 497,
         "club": "RealDutch Fight"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 20231,
+        "prestige": 13,
+        "teamWins": 1524,
+        "showdownWins": 497,
+        "club": "RealDutch Fight"
       }
     ],
     "#PLJRUQQR2": [
@@ -670443,6 +672539,14 @@
         "teamWins": 28747,
         "showdownWins": 4521,
         "club": "RealDutch II"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 115350,
+        "prestige": 105,
+        "teamWins": 28747,
+        "showdownWins": 4521,
+        "club": "RealDutch II"
       }
     ],
     "#2CRG8YYV2": [
@@ -671228,6 +673332,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 36567,
+        "prestige": 30,
+        "teamWins": 840,
+        "showdownWins": 1685,
+        "club": "RealDutch Nova"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 36567,
         "prestige": 30,
         "teamWins": 840,
@@ -672677,6 +674789,14 @@
         "teamWins": 14031,
         "showdownWins": 4753,
         "club": "RealDutch Glory"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 118128,
+        "prestige": 100,
+        "teamWins": 14036,
+        "showdownWins": 4753,
+        "club": "RealDutch Glory"
       }
     ],
     "#P2QCV0YJY": [
@@ -673172,6 +675292,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 122317,
+        "prestige": 115,
+        "teamWins": 11725,
+        "showdownWins": 6572,
+        "club": "RealDutch Glory"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 122317,
         "prestige": 115,
         "teamWins": 11725,
@@ -673837,6 +675965,14 @@
         "teamWins": 8552,
         "showdownWins": 4125,
         "club": "RealDutch Nova"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 54390,
+        "prestige": 6,
+        "teamWins": 8552,
+        "showdownWins": 4125,
+        "club": "RealDutch Nova"
       }
     ],
     "#L0RGJVJY": [
@@ -674250,6 +676386,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 161394,
+        "prestige": 150,
+        "teamWins": 42820,
+        "showdownWins": 12106,
+        "club": "RealDutch"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 161394,
         "prestige": 150,
         "teamWins": 42820,
@@ -674769,6 +676913,14 @@
         "trophies": 121149,
         "prestige": 112,
         "teamWins": 12695,
+        "showdownWins": 4268,
+        "club": "RealDutch Light"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 121187,
+        "prestige": 112,
+        "teamWins": 12705,
         "showdownWins": 4268,
         "club": "RealDutch Light"
       }
@@ -675295,6 +677447,14 @@
         "teamWins": 5635,
         "showdownWins": 4112,
         "club": "RealDutch Stars"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 100299,
+        "prestige": 52,
+        "teamWins": 5637,
+        "showdownWins": 4113,
+        "club": "RealDutch Stars"
       }
     ],
     "#GCJ8RRJCU": [
@@ -675695,6 +677855,14 @@
         "trophies": 86418,
         "prestige": 50,
         "teamWins": 7617,
+        "showdownWins": 2259,
+        "club": "RealDutch Stars"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 86556,
+        "prestige": 50,
+        "teamWins": 7629,
         "showdownWins": 2259,
         "club": "RealDutch Stars"
       }
@@ -676099,6 +678267,14 @@
         "teamWins": 8215,
         "showdownWins": 556,
         "club": "RealDutch Nova"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 54074,
+        "prestige": 45,
+        "teamWins": 8215,
+        "showdownWins": 556,
+        "club": "RealDutch Nova"
       }
     ],
     "#GJYQYUUJ8": [
@@ -676491,6 +678667,14 @@
         "trophies": 153053,
         "prestige": 127,
         "teamWins": 1627,
+        "showdownWins": 9403,
+        "club": "RealDutch"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 153135,
+        "prestige": 127,
+        "teamWins": 1636,
         "showdownWins": 9403,
         "club": "RealDutch"
       }
@@ -677209,6 +679393,14 @@
         "teamWins": 22725,
         "showdownWins": 4111,
         "club": "RealDutch"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 137075,
+        "prestige": 116,
+        "teamWins": 22725,
+        "showdownWins": 4111,
+        "club": "RealDutch"
       }
     ],
     "#G08CGYUC8": [
@@ -677628,6 +679820,14 @@
         "prestige": 20,
         "teamWins": 6639,
         "showdownWins": 2041,
+        "club": "RealDutch Nova"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 61140,
+        "prestige": 20,
+        "teamWins": 6652,
+        "showdownWins": 2053,
         "club": "RealDutch Nova"
       }
     ],
@@ -678231,6 +680431,14 @@
         "teamWins": 6458,
         "showdownWins": 8694,
         "club": "RealDutch Force"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 116150,
+        "prestige": 111,
+        "teamWins": 6461,
+        "showdownWins": 8695,
+        "club": "RealDutch Force"
       }
     ],
     "#2V0JUGRY9U": [
@@ -678593,6 +680801,14 @@
         "teamWins": 1678,
         "showdownWins": 762,
         "club": "RealDutch Fight"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 32686,
+        "prestige": 14,
+        "teamWins": 1678,
+        "showdownWins": 762,
+        "club": "RealDutch Fight"
       }
     ],
     "#20J8CY9": [
@@ -678945,6 +681161,14 @@
         "trophies": 129264,
         "prestige": 111,
         "teamWins": 14553,
+        "showdownWins": 2852,
+        "club": "RealDutch Force"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 129264,
+        "prestige": 111,
+        "teamWins": 14583,
         "showdownWins": 2852,
         "club": "RealDutch Force"
       }
@@ -679301,6 +681525,14 @@
         "teamWins": 22546,
         "showdownWins": 6616,
         "club": "RealDutch Light"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 90434,
+        "prestige": 62,
+        "teamWins": 22555,
+        "showdownWins": 6617,
+        "club": "RealDutch Light"
       }
     ],
     "#8P0Y8Y29Q": [
@@ -679634,6 +681866,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 124106,
+        "prestige": 110,
+        "teamWins": 24532,
+        "showdownWins": 3768,
+        "club": "RealDutch II"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 124106,
         "prestige": 110,
         "teamWins": 24532,
@@ -679995,6 +682235,14 @@
         "teamWins": 13471,
         "showdownWins": 5099,
         "club": "RealDutch Glory"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 132186,
+        "prestige": 105,
+        "teamWins": 13537,
+        "showdownWins": 5099,
+        "club": "RealDutch Glory"
       }
     ],
     "#YRGJR8PUR": [
@@ -680316,6 +682564,14 @@
         "prestige": 119,
         "teamWins": 9144,
         "showdownWins": 5778,
+        "club": "RealDutch"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 133205,
+        "prestige": 120,
+        "teamWins": 9177,
+        "showdownWins": 5815,
         "club": "RealDutch"
       }
     ],
@@ -680933,6 +683189,14 @@
         "teamWins": 4263,
         "showdownWins": 4208,
         "club": "RealDutch Stars"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 92448,
+        "prestige": 59,
+        "teamWins": 4263,
+        "showdownWins": 4208,
+        "club": "RealDutch Stars"
       }
     ],
     "#8R88JJRJU": [
@@ -681245,6 +683509,14 @@
         "trophies": 63633,
         "prestige": 44,
         "teamWins": 9289,
+        "showdownWins": 1125,
+        "club": "RealDutch Nova"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 63936,
+        "prestige": 44,
+        "teamWins": 9309,
         "showdownWins": 1125,
         "club": "RealDutch Nova"
       }
@@ -681561,6 +683833,14 @@
         "teamWins": 4545,
         "showdownWins": 2421,
         "club": "RealDutch Nova"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 33272,
+        "prestige": 11,
+        "teamWins": 4548,
+        "showdownWins": 2421,
+        "club": "RealDutch Nova"
       }
     ],
     "#2GVCUUGV2": [
@@ -681866,6 +684146,14 @@
         "prestige": 75,
         "teamWins": 9536,
         "showdownWins": 8023,
+        "club": "RealDutch Force"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 112001,
+        "prestige": 75,
+        "teamWins": 9549,
+        "showdownWins": 8028,
         "club": "RealDutch Force"
       }
     ],
@@ -682295,6 +684583,14 @@
         "teamWins": 4153,
         "showdownWins": 3461,
         "club": "RealDutch Nova"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 41765,
+        "prestige": 21,
+        "teamWins": 4159,
+        "showdownWins": 3461,
+        "club": "RealDutch Nova"
       }
     ],
     "#QRCQCJCR": [
@@ -682583,6 +684879,14 @@
         "trophies": 104125,
         "prestige": 67,
         "teamWins": 9140,
+        "showdownWins": 6424,
+        "club": "RealDutch Elite"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 104125,
+        "prestige": 67,
+        "teamWins": 9142,
         "showdownWins": 6424,
         "club": "RealDutch Elite"
       }
@@ -683209,6 +685513,14 @@
         "teamWins": 10977,
         "showdownWins": 5972,
         "club": "RealDutch Force"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 121659,
+        "prestige": 102,
+        "teamWins": 11018,
+        "showdownWins": 5972,
+        "club": "RealDutch Force"
       }
     ],
     "#J8QP8Y02R": [
@@ -683639,6 +685951,14 @@
         "teamWins": 2181,
         "showdownWins": 2011,
         "club": "RealDutch Fight"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 29352,
+        "prestige": 0,
+        "teamWins": 2181,
+        "showdownWins": 2011,
+        "club": "RealDutch Fight"
       }
     ],
     "#29L9GRUP2": [
@@ -683871,6 +686191,14 @@
         "trophies": 117885,
         "prestige": 71,
         "teamWins": 38902,
+        "showdownWins": 1342,
+        "club": "RealDutch Elite"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 117885,
+        "prestige": 71,
+        "teamWins": 38913,
         "showdownWins": 1342,
         "club": "RealDutch Elite"
       }
@@ -684107,6 +686435,14 @@
         "teamWins": 28837,
         "showdownWins": 5320,
         "club": "RealDutch Glory"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 114866,
+        "prestige": 89,
+        "teamWins": 28849,
+        "showdownWins": 5325,
+        "club": "RealDutch Glory"
       }
     ],
     "#2LPY0G288": [
@@ -684341,6 +686677,14 @@
         "teamWins": 9886,
         "showdownWins": 1534,
         "club": "RealDutch Nova"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 65068,
+        "prestige": 29,
+        "teamWins": 9886,
+        "showdownWins": 1535,
+        "club": "RealDutch Nova"
       }
     ],
     "#RU9CRQQ2": [
@@ -684566,6 +686910,14 @@
         "prestige": 138,
         "teamWins": 11795,
         "showdownWins": 13271,
+        "club": "RealDutch"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 156890,
+        "prestige": 138,
+        "teamWins": 11796,
+        "showdownWins": 13338,
         "club": "RealDutch"
       }
     ],
@@ -684793,6 +687145,14 @@
         "teamWins": 17509,
         "showdownWins": 15697,
         "club": "RealDutch"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 148777,
+        "prestige": 131,
+        "teamWins": 17510,
+        "showdownWins": 15765,
+        "club": "RealDutch"
       }
     ],
     "#8L0JP98QY": [
@@ -685014,6 +687374,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 100890,
+        "prestige": 82,
+        "teamWins": 7418,
+        "showdownWins": 5633,
+        "club": "RealDutch II"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 100890,
         "prestige": 82,
         "teamWins": 7418,
@@ -685367,6 +687735,14 @@
         "teamWins": 13427,
         "showdownWins": 3037,
         "club": "RealDutch Stars"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 85097,
+        "prestige": 50,
+        "teamWins": 13428,
+        "showdownWins": 3037,
+        "club": "RealDutch Stars"
       }
     ],
     "#QQVP92UUU": [
@@ -685569,6 +687945,14 @@
         "teamWins": 1291,
         "showdownWins": 1157,
         "club": "RealDutch Nova"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 34459,
+        "prestige": 24,
+        "teamWins": 1297,
+        "showdownWins": 1157,
+        "club": "RealDutch Nova"
       }
     ],
     "#20YQUCV8Y": [
@@ -685761,6 +688145,14 @@
         "trophies": 94632,
         "prestige": 63,
         "teamWins": 10028,
+        "showdownWins": 2342,
+        "club": "RealDutch Stars"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 94730,
+        "prestige": 63,
+        "teamWins": 10041,
         "showdownWins": 2342,
         "club": "RealDutch Stars"
       }
@@ -685957,6 +688349,14 @@
         "teamWins": 3490,
         "showdownWins": 1710,
         "club": "RealDutch Fight"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 38458,
+        "prestige": 24,
+        "teamWins": 3490,
+        "showdownWins": 1710,
+        "club": "RealDutch Fight"
       }
     ],
     "#99P8QY9GJ": [
@@ -686143,6 +688543,14 @@
         "teamWins": 8070,
         "showdownWins": 9696,
         "club": "RealDutch Elite"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 125037,
+        "prestige": 120,
+        "teamWins": 8070,
+        "showdownWins": 9713,
+        "club": "RealDutch Elite"
       }
     ],
     "#2JUG0QCCL": [
@@ -686325,6 +688733,14 @@
       {
         "date": "2026-12-21",
         "trophies": 132809,
+        "prestige": 118,
+        "teamWins": 6732,
+        "showdownWins": 6630,
+        "club": "RealDutch Force"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 132833,
         "prestige": 118,
         "teamWins": 6732,
         "showdownWins": 6630,
@@ -686515,6 +688931,14 @@
         "teamWins": 1590,
         "showdownWins": 1529,
         "club": "RealDutch Nova"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 45183,
+        "prestige": 9,
+        "teamWins": 1598,
+        "showdownWins": 1529,
+        "club": "RealDutch Nova"
       }
     ],
     "#2V8QVUJR2U": [
@@ -686693,6 +689117,14 @@
         "teamWins": 1538,
         "showdownWins": 1697,
         "club": "RealDutch Fight"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 42590,
+        "prestige": 25,
+        "teamWins": 1538,
+        "showdownWins": 1697,
+        "club": "RealDutch Fight"
       }
     ],
     "#GG9JJRRC2": [
@@ -686860,6 +689292,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 114884,
+        "prestige": 106,
+        "teamWins": 17005,
+        "showdownWins": 5779,
+        "club": "RealDutch Elite"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 114884,
         "prestige": 106,
         "teamWins": 17005,
@@ -687181,6 +689621,14 @@
         "teamWins": 17679,
         "showdownWins": 4261,
         "club": "RealDutch Force"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 116634,
+        "prestige": 104,
+        "teamWins": 17693,
+        "showdownWins": 4261,
+        "club": "RealDutch Force"
       }
     ],
     "#GYQ9GPPVC": [
@@ -687344,6 +689792,14 @@
         "prestige": 69,
         "teamWins": 4726,
         "showdownWins": 4248,
+        "club": "RealDutch Stars"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 98291,
+        "prestige": 69,
+        "teamWins": 4760,
+        "showdownWins": 4250,
         "club": "RealDutch Stars"
       }
     ],
@@ -687551,6 +690007,14 @@
         "teamWins": 2015,
         "showdownWins": 1813,
         "club": "RealDutch Nova"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 33066,
+        "prestige": 7,
+        "teamWins": 2015,
+        "showdownWins": 1813,
+        "club": "RealDutch Nova"
       }
     ],
     "#2UCGGPVCGU": [
@@ -687680,6 +690144,14 @@
         "prestige": 29,
         "teamWins": 1408,
         "showdownWins": 944,
+        "club": "RealDutch Nova"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 34806,
+        "prestige": 29,
+        "teamWins": 1433,
+        "showdownWins": 946,
         "club": "RealDutch Nova"
       }
     ],
@@ -687909,6 +690381,14 @@
         "teamWins": 4408,
         "showdownWins": 3622,
         "club": "RealDutch Stars"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 97662,
+        "prestige": 50,
+        "teamWins": 4411,
+        "showdownWins": 3622,
+        "club": "RealDutch Stars"
       }
     ],
     "#2YLULRQL0": [
@@ -688030,6 +690510,14 @@
         "prestige": 13,
         "teamWins": 12198,
         "showdownWins": 6130,
+        "club": "RealDutch Nova"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 67849,
+        "prestige": 13,
+        "teamWins": 12206,
+        "showdownWins": 6133,
         "club": "RealDutch Nova"
       }
     ],
@@ -688153,6 +690641,14 @@
         "teamWins": 1405,
         "showdownWins": 1225,
         "club": "RealDutch Fight"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 25407,
+        "prestige": 1,
+        "teamWins": 1405,
+        "showdownWins": 1225,
+        "club": "RealDutch Fight"
       }
     ],
     "#2R0L90RPLC": [
@@ -688266,6 +690762,14 @@
         "prestige": 88,
         "teamWins": 4043,
         "showdownWins": 2398,
+        "club": "RealDutch Elite"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 98758,
+        "prestige": 88,
+        "teamWins": 4070,
+        "showdownWins": 2423,
         "club": "RealDutch Elite"
       }
     ],
@@ -688381,6 +690885,14 @@
         "teamWins": 18086,
         "showdownWins": 2799,
         "club": "RealDutch Glory"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 119106,
+        "prestige": 96,
+        "teamWins": 18097,
+        "showdownWins": 2799,
+        "club": "RealDutch Glory"
       }
     ],
     "#2UURJJ90Y": [
@@ -688494,6 +691006,14 @@
         "prestige": 114,
         "teamWins": 6469,
         "showdownWins": 4990,
+        "club": "RealDutch Glory"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 123791,
+        "prestige": 114,
+        "teamWins": 6478,
+        "showdownWins": 4991,
         "club": "RealDutch Glory"
       }
     ],
@@ -688653,6 +691173,14 @@
         "teamWins": 12824,
         "showdownWins": 5958,
         "club": "RealDutch Force"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 123419,
+        "prestige": 108,
+        "teamWins": 12830,
+        "showdownWins": 5958,
+        "club": "RealDutch Force"
       }
     ],
     "#2ULRJRC8Y": [
@@ -688746,6 +691274,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 106980,
+        "prestige": 90,
+        "teamWins": 23072,
+        "showdownWins": 4224,
+        "club": "RealDutch Stars"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 106980,
         "prestige": 90,
         "teamWins": 23072,
@@ -688848,6 +691384,14 @@
         "prestige": 63,
         "teamWins": 17312,
         "showdownWins": 5380,
+        "club": "RealDutch Stars"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 98203,
+        "prestige": 63,
+        "teamWins": 17347,
+        "showdownWins": 5391,
         "club": "RealDutch Stars"
       }
     ],
@@ -689037,6 +691581,14 @@
         "teamWins": 4657,
         "showdownWins": 1630,
         "club": "RealDutch Minis"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 35634,
+        "prestige": 8,
+        "teamWins": 4657,
+        "showdownWins": 1636,
+        "club": "RealDutch Minis"
       }
     ],
     "#2QGCL8P9": [
@@ -689126,6 +691678,14 @@
         "prestige": 107,
         "teamWins": 13313,
         "showdownWins": 4226,
+        "club": "RealDutch Elite"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 117299,
+        "prestige": 108,
+        "teamWins": 13328,
+        "showdownWins": 4236,
         "club": "RealDutch Elite"
       }
     ],
@@ -689246,6 +691806,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 56450,
+        "prestige": 31,
+        "teamWins": 5022,
+        "showdownWins": 3450,
+        "club": "RealDutch Nova"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 56450,
         "prestige": 31,
         "teamWins": 5022,
@@ -689375,6 +691943,14 @@
         "teamWins": 16129,
         "showdownWins": 7715,
         "club": "RealDutch Elite"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 110864,
+        "prestige": 83,
+        "teamWins": 16129,
+        "showdownWins": 7715,
+        "club": "RealDutch Elite"
       }
     ],
     "#20QUJQYYU": [
@@ -689444,6 +692020,14 @@
       },
       {
         "date": "2026-12-21",
+        "trophies": 35745,
+        "prestige": 7,
+        "teamWins": 4310,
+        "showdownWins": 1742,
+        "club": "RealDutch Nova"
+      },
+      {
+        "date": "2026-12-22",
         "trophies": 35745,
         "prestige": 7,
         "teamWins": 4310,
@@ -689541,6 +692125,14 @@
         "teamWins": 6540,
         "showdownWins": 3645,
         "club": "RealDutch Light"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 77521,
+        "prestige": 44,
+        "teamWins": 6540,
+        "showdownWins": 3645,
+        "club": "RealDutch Light"
       }
     ],
     "#LJQC22R0R": [
@@ -689633,6 +692225,14 @@
         "teamWins": 13294,
         "showdownWins": 6125,
         "club": "RealDutch Stars"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 93896,
+        "prestige": 65,
+        "teamWins": 13296,
+        "showdownWins": 6128,
+        "club": "RealDutch Stars"
       }
     ],
     "#89CVRRGPV": [
@@ -689691,6 +692291,14 @@
         "teamWins": 982,
         "showdownWins": 1723,
         "club": "RealDutch Nova"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 32434,
+        "prestige": 10,
+        "teamWins": 982,
+        "showdownWins": 1723,
+        "club": "RealDutch Nova"
       }
     ],
     "#2VYLCGUVLV": [
@@ -689731,6 +692339,14 @@
         "trophies": 104500,
         "prestige": 67,
         "teamWins": 3718,
+        "showdownWins": 3405,
+        "club": "RealDutch Stars"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 104580,
+        "prestige": 67,
+        "teamWins": 3721,
         "showdownWins": 3405,
         "club": "RealDutch Stars"
       }
@@ -689777,6 +692393,14 @@
         "teamWins": 17310,
         "showdownWins": 7043,
         "club": "RealDutch"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 108529,
+        "prestige": 94,
+        "teamWins": 17316,
+        "showdownWins": 7043,
+        "club": "RealDutch"
       }
     ],
     "#YVPL9RL0P": [
@@ -689795,6 +692419,14 @@
         "teamWins": 25340,
         "showdownWins": 6219,
         "club": "RealDutch"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 154117,
+        "prestige": 144,
+        "teamWins": 25373,
+        "showdownWins": 6219,
+        "club": "RealDutch"
       }
     ],
     "#2QQCRL0YU": [
@@ -689811,6 +692443,14 @@
         "trophies": 115944,
         "prestige": 92,
         "teamWins": 20121,
+        "showdownWins": 3600,
+        "club": "RealDutch"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 115944,
+        "prestige": 92,
+        "teamWins": 20125,
         "showdownWins": 3600,
         "club": "RealDutch"
       }
@@ -689841,6 +692481,14 @@
         "teamWins": 1900,
         "showdownWins": 1372,
         "club": "RealDutch Nova"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 37097,
+        "prestige": 17,
+        "teamWins": 1900,
+        "showdownWins": 1372,
+        "club": "RealDutch Nova"
       }
     ],
     "#2R8YR98LU": [
@@ -689849,6 +692497,14 @@
         "trophies": 113603,
         "prestige": 97,
         "teamWins": 22466,
+        "showdownWins": 2377,
+        "club": "RealDutch Elite"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 113623,
+        "prestige": 97,
+        "teamWins": 22477,
         "showdownWins": 2377,
         "club": "RealDutch Elite"
       }
@@ -689861,6 +692517,14 @@
         "teamWins": 10734,
         "showdownWins": 3939,
         "club": "RealDutch Elite"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 110224,
+        "prestige": 96,
+        "teamWins": 10753,
+        "showdownWins": 3939,
+        "club": "RealDutch Elite"
       }
     ],
     "#L90Y8GPP9": [
@@ -689869,6 +692533,14 @@
         "trophies": 118822,
         "prestige": 110,
         "teamWins": 17622,
+        "showdownWins": 4782,
+        "club": "RealDutch Force"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 118833,
+        "prestige": 110,
+        "teamWins": 17623,
         "showdownWins": 4782,
         "club": "RealDutch Force"
       }
@@ -689881,6 +692553,14 @@
         "teamWins": 15038,
         "showdownWins": 19517,
         "club": "RealDutch Force"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 118835,
+        "prestige": 96,
+        "teamWins": 15039,
+        "showdownWins": 19561,
+        "club": "RealDutch Force"
       }
     ],
     "#YGUU8V02U": [
@@ -689889,6 +692569,14 @@
         "trophies": 93782,
         "prestige": 75,
         "teamWins": 5119,
+        "showdownWins": 4995,
+        "club": "RealDutch Stars"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 93815,
+        "prestige": 75,
+        "teamWins": 5123,
         "showdownWins": 4995,
         "club": "RealDutch Stars"
       }
@@ -689901,6 +692589,14 @@
         "teamWins": 5012,
         "showdownWins": 3232,
         "club": "RealDutch Nova"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 52669,
+        "prestige": 10,
+        "teamWins": 5013,
+        "showdownWins": 3232,
+        "club": "RealDutch Nova"
       }
     ],
     "#2YVULVLYQ9": [
@@ -689909,6 +692605,14 @@
         "trophies": 46544,
         "prestige": 26,
         "teamWins": 3983,
+        "showdownWins": 1096,
+        "club": "RealDutch Fight"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 46544,
+        "prestige": 26,
+        "teamWins": 3985,
         "showdownWins": 1096,
         "club": "RealDutch Fight"
       }
@@ -689921,6 +692625,44 @@
         "teamWins": 2917,
         "showdownWins": 1441,
         "club": "RealDutch Fight"
+      },
+      {
+        "date": "2026-12-22",
+        "trophies": 40188,
+        "prestige": 22,
+        "teamWins": 2917,
+        "showdownWins": 1444,
+        "club": "RealDutch Fight"
+      }
+    ],
+    "#9YVLLPL90": [
+      {
+        "date": "2026-12-22",
+        "trophies": 109053,
+        "prestige": 100,
+        "teamWins": 16903,
+        "showdownWins": 5381,
+        "club": "RealDutch II"
+      }
+    ],
+    "#9RJRVGGC": [
+      {
+        "date": "2026-12-22",
+        "trophies": 105107,
+        "prestige": 85,
+        "teamWins": 22883,
+        "showdownWins": 8538,
+        "club": "RealDutch II"
+      }
+    ],
+    "#2UCGR0C89U": [
+      {
+        "date": "2026-12-22",
+        "trophies": 50926,
+        "prestige": 35,
+        "teamWins": 3233,
+        "showdownWins": 2292,
+        "club": "RealDutch Nova"
       }
     ]
   }
